@@ -6,7 +6,7 @@
 
 How the words, their order and their cards were chosen.
 
-🗃️ **[Front page](README.md)** · 📊 **[Frequency list](spoken-frequency-list.md)** · 🧩 **[Grammar deck](grammar-deck.md)**
+🗃️ **[Front page](README.md)** · 🗣️ **[New dictionary](spoken-frequency-dictionary.md)** · 📊 **[Frequency list](spoken-frequency-list.md)** · 🧩 **[Grammar deck](grammar-deck.md)**
 
 </div>
 
@@ -16,7 +16,10 @@ How the words, their order and their cards were chosen.
 
 **Status:** stopped on December 29th, 2026. The word list is finished, but I won't make the cards. The [front page](README.md) says why.
 
-**Last updated:** December 29th, 2026
+**Last updated:** January 1st, 2027
+
+> [!TIP]
+> **If you build a deck, about 3,000 cards are enough.** Take the order from the [spoken frequency dictionary](spoken-frequency-dictionary.md) of January 1st, 2027. In recorded everyday talk, 1,000 cards cover 83 to 91 of 100 words, 2,000 cover 87 to 93, and 3,000 cover 89 to 95. The next 1,000 add only about 1 more. How I counted is [here](spoken-frequency-dictionary.md#how-many-words-and-cards).
 
 > [!NOTE]
 > Made with Claude (AI), which also wrote this page. See [How AI was used](#how-ai-was-used).

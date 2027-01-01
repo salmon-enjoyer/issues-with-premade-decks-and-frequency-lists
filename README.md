@@ -10,17 +10,22 @@ I wanted a premade Anki deck for everyday spoken Japanese.<br>These pages show h
 
 ---
 
-**Status:** finished. I stopped on December 29th, 2026, before any card was made.
+**Status:** I stopped the deck on December 29th, 2026, before any card was made. A new frequency dictionary followed on January 1st, 2027.
 
-**Last updated:** December 29th, 2026
+**Last updated:** January 1st, 2027
 
 > [!NOTE]
 > Made with Claude (AI), which also wrote these pages. See [How AI was used](#how-ai-was-used).
+
+> [!TIP]
+> **New on January 1st, 2027:** I built a new list for spoken Japanese and tested it with recorded everyday conversations. It beats 日常 in all nine tests. With about 3,000 cards from it, you know 89 to 95 of 100 words that people say. The [new page](spoken-frequency-dictionary.md) has the numbers. Everything below is about the older list and its deck.
 
 ## What's here
 
 | Article | What you find there |
 |---|---|
+| 🗣️ **[Spoken frequency dictionary](spoken-frequency-dictionary.md)** | New: the best order for everyday talk, and how many cards it takes |
+| 🧪 **[Methods](spoken-frequency-dictionary-methods.md)** | New: every source, test, show, and channel behind it |
 | 📊 **[Spoken frequency list](spoken-frequency-list.md)** | How everyday words were put in order |
 | 🗂️ **[Vocabulary deck](vocabulary-deck.md)** | How its words and cards were chosen |
 | 🧩 **[Grammar deck](grammar-deck.md)** | How Bunpro and Nihongokyoshi became one list |
@@ -81,11 +86,11 @@ Mining means that I make a card myself when I meet a new word. I had mined 391 c
 - **Studies don't name one winner.** In six experiments, people remembered more with flashcards that they had made themselves ([Pan et al., 2023](https://doi.org/10.1037/mac0000083)). They learned from texts, not from word lists. In a review of 32 studies about vocabulary cards, ready-made cards showed the larger effects more often ([Lei and Reynolds, 2022](https://doi.org/10.3389/fpsyg.2022.984211)).
 - **Studying words beats only watching.** With flashcards, word lists, and written exercises, learners knew about 60% of the words right afterwards and 39% later ([Webb et al., 2020](https://doi.org/10.1111/modl.12671)). From only watching, they picked up 7%, and 5% later ([Webb et al., 2023](https://doi.org/10.1017/S0261444822000507)). The studies used different tests, so these numbers only show the direction.
 
-**Result:** a premade deck pays off for the first 3,000 places at most. After that, mining fits better. The frequency list still helps there, because Yomitan can show the place of each new word.
+**Result:** a premade deck pays off for the first 3,000 places at most. After that, mining fits better. The frequency list still helps there, because Yomitan can show the place of each new word. The [new list](spoken-frequency-dictionary.md#how-many-words-and-cards) says the same: after about 3,000 cards, the next 1,000 add only about 1 of 100 words.
 
 ## Limitations
 
-1. **Nobody counted private talk.** 日常 and Global count the text of media. YouTube and TUBELEX count public speech. So I can't prove that the order fits what people say at home.
+1. **Nobody counted private talk.** 日常 and Global count the text of media. YouTube and TUBELEX count public speech. So I can't prove that the order fits what people say at home. The [new list](spoken-frequency-dictionary.md#how-good-is-it) was tested with recorded private talk.
 2. **Both lists have the same maker.** They come from one website and one program. They share their mistakes, and one can't correct the other.
 3. **The judges aren't neutral.** The YouTube list shows the Covid years: コロナ is number 508 and ワクチン (vaccine) is 1,092. From TUBELEX, I only used the 5,000 most common words.
 4. **The shares are estimates.** The lists have ranks and no counts. The 81% for the first 3,000 places can be anything between 74% and 86%.
@@ -121,7 +126,7 @@ I took these things for granted when I started. The table says what the tests sh
 
 ## If you want to build one anyway
 
-1. Stop at place 3,000, or at 8,000 at the latest. Mine the rest.
+1. Take the order from the [new list](spoken-frequency-dictionary.md). Stop at about 3,000 cards, or at 5,000 at the latest. Mine the rest.
 2. Count words and not ranks when you draw a line.
 3. Compare every place with a list that counts words as they are written.
 4. Decide first what happens with word plus grammar, counters, prefixes, suffixes, names, and noises. The [vocabulary deck](vocabulary-deck.md#rules-from-my-own-check) has my rules.
@@ -132,6 +137,8 @@ I took these things for granted when I started. The table says what the tests sh
 I made the rules and the decisions. Claude wrote the programs, read the words, set the flags, ran the tests, and wrote these pages. More about it is in each article.
 
 ## Credits
+
+The new dictionary has its own [credits](spoken-frequency-dictionary.md#credits). These are for the older list and the decks:
 
 - [Jiten](https://jiten.moe) made both frequency lists.
 - YouTube, CC100, and BCCWJ come from [MarvNC's collection for Yomitan](https://github.com/MarvNC/yomitan-dictionaries), and TUBELEX comes from [naist-nlp](https://github.com/naist-nlp/tubelex).

@@ -6,7 +6,7 @@
 
 How two frequency lists from Jiten were joined into one order<br>for everyday spoken Japanese.
 
-🗃️ **[Front page](README.md)** · 🗂️ **[Vocabulary deck](vocabulary-deck.md)** · 🧩 **[Grammar deck](grammar-deck.md)**
+🗃️ **[Front page](README.md)** · 🗣️ **[New dictionary](spoken-frequency-dictionary.md)** · 🗂️ **[Vocabulary deck](vocabulary-deck.md)** · 🧩 **[Grammar deck](grammar-deck.md)**
 
 </div>
 
@@ -16,7 +16,10 @@ How two frequency lists from Jiten were joined into one order<br>for everyday sp
 
 **Status:** finished. I stopped the project on December 29th, 2026, so this is the last version.
 
-**Last updated:** December 29th, 2026
+**Last updated:** January 1st, 2027
+
+> [!TIP]
+> **There is a better list now:** the [spoken frequency dictionary](spoken-frequency-dictionary.md) of January 1st, 2027. It was tested with recorded everyday conversations, and its shows and channels were picked by hand. This page shows the older list.
 
 > [!NOTE]
 > Made with Claude (AI), which also wrote this page. See [How AI was used](#how-ai-was-used).
