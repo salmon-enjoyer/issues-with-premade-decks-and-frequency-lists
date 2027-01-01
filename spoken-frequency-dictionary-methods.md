@@ -251,6 +251,18 @@ Everything from 15 to 40 % is a tie. So the rule "without a script first" decide
 
 The recipe: **YouTube 1, TV 1, dramas 1, TUBELEX 2.** V3 on top changes the score by +0.06, 日常 by −0.11. 日常 adds nothing because 13 of its 14 titles are already in the hand-picked lists. Without TUBELEX and V3, the best score is 64.6.
 
+**What does each part do?** This is the recipe with one part left out. The whole recipe has 65.8:
+
+| Left out | Score | Tests that get worse by more than luck |
+|---|---:|---:|
+| TUBELEX | 64.3 | 6 of 9 |
+| The dramas | 65.1 | 5 of 9 |
+| YouTube and TV together | 65.0 | 4 of 9 |
+| Only YouTube | 65.8 | 0 of 9 |
+| Only TV | 65.9 | 0 of 9 |
+
+TUBELEX and the dramas do work that no other part does. YouTube and TV do the same job, so for the score one of them would be enough. Both stay in, because talk from 65 titles is safer than talk from 18 or 47: no single person or show counts too much.
+
 ## 10. Two safety rules
 
 1. **The average is taken of the logarithms.** 100 and 10,000 meet at 1,000 and not at 5,050. Other ways of averaging were not better.
@@ -422,7 +434,7 @@ All files are on my computer, in the folder `Spoken dictionary`.
 |---|---|
 | `make the spoken list.py` | Makes the list. The recipe stands at its top |
 | `find the whole words.py` | Finds the words that TUBELEX doesn't cut. Run it first when a list is new |
-| `test a list.py` | The three tests, for any Yomitan frequency list |
+| `test a list.py` | The three tests, for any Yomitan frequency list. Its whole-word numbers are up to 1 point higher than in part 13, because it only knows the words of the lists that you give it |
 | `try every mix.py` | All mixes, votes, topics, and rules |
 | `how many cards.py` | Counts the cards and what they cover |
 | `how much dialect.py` | Looks up every dialect word |

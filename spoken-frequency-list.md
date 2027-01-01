@@ -19,7 +19,7 @@ How two frequency lists from Jiten were joined into one order<br>for everyday sp
 **Last updated:** January 1st, 2027
 
 > [!TIP]
-> **There is a better list now:** the [spoken frequency dictionary](spoken-frequency-dictionary.md) of January 1st, 2027. It was tested with recorded everyday conversations, and its shows and channels were picked by hand. This page shows the older list.
+> **There is a newer list now:** the [spoken frequency dictionary](spoken-frequency-dictionary.md) of January 1st, 2027. It was tested with recorded everyday conversations, and its shows and channels were picked by hand. This page shows the older list.
 
 > [!NOTE]
 > Made with Claude (AI), which also wrote this page. See [How AI was used](#how-ai-was-used).

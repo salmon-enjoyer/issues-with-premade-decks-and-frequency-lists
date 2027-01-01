@@ -26,7 +26,7 @@ Which words do Japanese people say most when they just talk?<br>How I mixed, tes
 ## In short
 
 - **The best mix is simple:** hand-picked YouTube channels, TV shows without a script, and everyday dramas get one vote each. TUBELEX gets two, but only with its everyday topics.
-- **80 % of the votes go to YouTube and TV talk, only 20 % to dramas with a script.** I picked the channels and shows by hand: no channels for learners, no lectures.
+- **80 % of the votes go to YouTube and TV talk, only 20 % to dramas with a script.** Every channel and show was looked at one by one: no channels for learners, no lectures.
 - **It beats 日常 in all nine tests,** by 3.5 to 5.8 points. I tried all 8,184 possible mixes, and no other one is clearly better.
 - **For a deck, about 3,000 cards are enough.** With them you know 89 to 95 of 100 words that people say. After that, mining is the better way.
 
@@ -112,7 +112,9 @@ Every show and channel was checked by hand. All names are in the [methods](spoke
 | 日常 | Not as a list of its own | | 13 of its 14 titles are in the lists above already. On top it changes the score by −0.11 |
 | YouTube V3 | | All of it | On top of TUBELEX it changes the score by +0.06, so nothing |
 
-**Why dramas at all?** They have a script, but people talk to each other in them. They bring words of private life that YouTube and TV hardly have: 入院, 給料, 引っ越し, 用事, 上司, 離婚. Without them the score is 65.1 and not 65.8.
+**Why dramas at all?** They have a script, but people talk to each other in them. They bring words of private life that YouTube and TV hardly have: 入院, 給料, 引っ越し, 用事, 上司, 離婚. Without them the score falls from 65.8 to 65.1, and 5 of the nine tests get worse by more than luck.
+
+**Why both YouTube and TV?** They do the same job. Without one of them the score stays the same, without both it falls to 65.0. I keep both, so that no single person or show counts too much.
 
 ## Where I cut, and why
 
