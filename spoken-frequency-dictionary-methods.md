@@ -555,7 +555,7 @@ All files are on my computer, in the folder `Spoken dictionary`.
 | `try every mix.py` | Tries all mixes, votes, topics, and rules. Its part `duel` compares a few recipes in about ten seconds |
 | `test a list.py` | Runs the older score. It also counts the words that nobody says and the 100 typical words of talk |
 | `how many cards.py` | Counts the cards and what they cover |
-| `how much dialect.py` | Looks up every dialect word |
+| `how much dialect.py` | Looks up the 350 dialect words |
 | `find the whole words.py` | Finds the words that TUBELEX doesn't cut. Only needed for mixes with TUBELEX |
 | `how modern are the accents.py` | Tests the pitch dictionaries |
 

@@ -96,7 +96,7 @@ The places of some words in each list:
 - ママ is wrong in Jiten's new data, so I gave it the number of パパ. People say both words about equally often.
 - わよ and 犯人 are script words that came in with the dramas, but they come after the first 2,000.
 
-**Dialect:** many TV comedians speak Kansai-ben, so I had every dialect word checked. 31 of them are among the first 10,000 places. In 日常, it's 33. ほんま is at 1,309, and in recorded everyday talk it's at 913. I also tested the first version without the eight shows of Kansai comedians. It was no better, so they stay in.
+**Dialect:** many TV comedians speak Kansai-ben, so I had 350 words checked that JMdict marks only as dialect. 31 of them are among the first 10,000 places. In 日常, it's 33. ほんま is at 1,309, and in recorded everyday talk it's at 913. I also tested the first version without the eight shows of Kansai comedians. It was no better, so they stay in.
 
 ## What went in, and what stayed out
 
