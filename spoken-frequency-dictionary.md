@@ -14,7 +14,7 @@ The words that Japanese people say most when they just talk,<br>and how I mixed,
 
 **Who it's for:** learners who want to know which words come first in everyday talk, and anyone who wants to check or copy the method.
 
-**Status:** the list is ready.
+**Status:** the list is ready. This is its second version. The first one had YouTube's automatic subtitles in it.
 
 **Last updated:** January 1st, 2027
 
@@ -25,10 +25,10 @@ The words that Japanese people say most when they just talk,<br>and how I mixed,
 
 ## In short
 
-- The best mix is simple. Hand-picked YouTube channels, TV shows without a script, and everyday dramas get one vote each. TUBELEX gets two, but only with its everyday topics.
-- 80% of the votes go to talk on YouTube and TV, and only 20% to dramas with a script. I had every channel and show checked one by one. Channels for learners and lectures are out.
-- It beats 日常 in all nine tests, by 3.5 to 5.8 points. I tried all 8,184 possible mixes, and no other one is clearly better.
-- For a deck, about 3,000 cards are enough. With them, you know 89 to 95 of 100 words that people say. After that, mining is better.
+- The recipe is simple. Hand-picked YouTube channels, TV shows without a script, and everyday dramas get one vote each.
+- I had every channel and show checked one by one. Channels for learners, lectures, and channels with automatic subtitles are out. TUBELEX is out too, because about half of its subtitles are automatic.
+- It is closer to real talk than 日常, with 70.7 points against 68.0. I tried all 8,184 possible mixes, and no other one that follows my rules is clearly better.
+- For a deck, about 3,000 cards are enough. With them, you know 89 to 94 of 100 words that people say. After that, mining is better.
 
 On this page:
 
@@ -44,85 +44,83 @@ On this page:
 
 | Part | Votes | What's in it |
 |---|---:|---|
-| YouTube | 1 | 18 hand-picked channels, 2,661 videos, 4.8 million words on Jiten |
-| TV without a script | 1 | 47 hand-picked shows on Jiten |
-| Everyday dramas | 1 | 1,579 dramas since 2010 on Jiten, without crime, fantasy, history, and the like |
-| TUBELEX | 2 | Subtitles from 12,308 YouTube channels, only the topics people, entertainment, comedy, travel, and pets |
+| YouTube | 1 | 13 hand-picked channels, 2,468 videos, 3.0 million words on Jiten |
+| TV without a script | 1 | 59 hand-picked shows on Jiten |
+| Everyday dramas | 1 | 1,579 dramas since 2010 on Jiten, mostly about family, love, school, and work |
 
-A word's place is the average of its places in the four lists. No list may put a word more than 4 times higher or lower than the nearest other list, so one show can't push up its own words.
+A word's place is the average of its places in the three lists. No list may put a word more than 4 times higher or lower than the nearest other list, so one show can't push up its own words.
 
 ## How good is it?
 
 Two collections of real conversation are the judges. In both, people were recorded while they chatted, without a script.
 
-| List | Score | Judge 1 | Judge 2 | Whole words | Words both judges have | Words nobody says |
-|---|---:|---:|---:|---:|---:|---:|
-| 日常 | 61.0 | 66.3 | 62.7 | 56.0 | 77.4 | 54 |
-| Jiten's free YouTube list | 63.7 | 69.2 | 66.2 | 58.9 | 80.7 | 7 |
-| TUBELEX, five topics | 60.9 | 70.5 | 66.8 | 47.4 | 82.0 | 16 |
-| YouTube V3, everyday topics | 60.9 | 70.8 | 66.3 | 48.6 | 81.7 | 9 |
-| The trial of 31 December | 65.1 | 71.4 | 67.4 | 59.1 | 82.9 | 7 |
-| **The new list** | **65.8** | **72.1** | **68.1** | **59.8** | **83.7** | **8** |
+| List | Score | Judge 1 | Judge 2 | Automatic subtitles in it |
+|---|---:|---:|---:|---|
+| 日常 | 68.0 | 70.0 | 66.1 | Yes, about a fifth |
+| Jiten's free YouTube list | 70.6 | 71.9 | 69.3 | Yes |
+| The first version of this list | 71.7 | 73.5 | 69.9 | Yes |
+| **The new list** | **70.7** | **72.2** | **69.2** | **No** |
+| The two judges with each other | 73.6 | | | |
 
-How to read it: take the 3,000 words that people say most. The number says how many of every 100 are also among the first 3,000 of the list. The [methods](spoken-frequency-dictionary-methods.md#3-how-a-list-gets-its-score) explain each test.
+How to read it: take the 1,000 words that people say most. The test counts how many of every 100 are also among the first 1,000 of the list. It does the same with 3,000 and 5,000 words, and the score is the average. The [methods](spoken-frequency-dictionary-methods.md#3-how-a-list-gets-its-score) explain the test.
 
-- It beats 日常 in all nine tests, by 3.5 to 5.8 points. That is clearly more than luck.
-- It beats Jiten's free YouTube list in all nine too, and in 7 of them by more than luck.
-- **It is close to the ceiling.** The two judges agree with each other on 79, 73, and 68 of 100 words. The list reaches 71, 72, 70 with judge 1 and 67, 68, 67 with judge 2.
+- It beats 日常 by 2.7 points. That is more than luck, with both judges.
+- It ties with Jiten's free YouTube list. But that list has 19 channels for learners and automatic subtitles in it.
+- It scores 1 point less than its own first version, because the automatic subtitles are out and the list has less text now. For learning, it makes no difference: with 3,000 cards, you know 94.4 of 100 words instead of 94.6.
+- Slang is mostly in the right place too. JMdict marks some words as colloquial, slang, or abbreviations, and 218 of them come up in the recordings. This list has 81 of 100 about where people have them, and 日常 has 75.
 
 The places of some words in each list:
 
 | Word | 日常 | Jiten (YouTube) | The new list |
 |---|---:|---:|---:|
-| 相席 | 264 | 24,888 | 16,140 |
-| ミニマリスト | 789 | 11,908 | 21,536 |
-| 文法 | 39,306 | 4,253 | 23,658 |
-| 高評価 | 1,485 | 3,465 | 9,298 |
-| 刑事 | 11,490 | 12,088 | 5,420 |
-| うん | 43 | 128 | 74 |
-| めっちゃ | 97 | 369 | 181 |
-| ヤバい | 177 | 1,913 | 846 |
-| ほんま | 187 | 3,104 | 1,286 |
-| スマホ | 1,105 | 774 | 1,407 |
-| お酒 | 959 | 1,330 | 917 |
-| ママ | 1,336 | 20,263 | 1,192 |
-| 入院 | 6,881 | 6,606 | 3,656 |
-| 給料 | 6,491 | 2,386 | 4,029 |
-| 冷蔵庫 | 2,161 | 1,613 | 2,001 |
-| 自撮り | 9,189 | 7,103 | 5,941 |
-| わよ | 4,901 | 4,516 | 2,093 |
-| 犯人 | 5,764 | 5,686 | 3,646 |
+| 相席 | 264 | 24,888 | 12,601 |
+| ミニマリスト | 789 | 11,908 | 30,974 |
+| 文法 | 39,306 | 4,253 | 17,612 |
+| 高評価 | 1,485 | 3,465 | 8,967 |
+| 刑事 | 11,490 | 12,088 | 5,690 |
+| うん | 43 | 128 | 65 |
+| めっちゃ | 97 | 369 | 168 |
+| ヤバい | 177 | 1,913 | 258 |
+| ほんま | 187 | 3,104 | 1,309 |
+| スマホ | 1,105 | 774 | 1,608 |
+| お酒 | 959 | 1,330 | 1,183 |
+| ママ | 1,336 | 20,263 | 1,577 |
+| 入院 | 6,881 | 6,606 | 3,847 |
+| 給料 | 6,491 | 2,386 | 3,453 |
+| 冷蔵庫 | 2,161 | 1,613 | 2,418 |
+| 自撮り | 9,189 | 7,103 | 6,437 |
+| わよ | 4,901 | 4,516 | 2,422 |
+| 犯人 | 5,764 | 5,686 | 3,001 |
 
 - 相席 is the word of one show, and 文法 comes from lessons. Both are far back now.
-- ママ is wrong in Jiten's new data, so I fixed it with TUBELEX.
+- ママ is wrong in Jiten's new data, so I gave it the number of パパ. People say both words about equally often.
 - わよ and 犯人 are script words that came in with the dramas, but they come after the first 2,000.
 
-**Dialect:** many TV comedians speak Kansai-ben, so I had every dialect word checked. 27 of them are among the first 10,000 places. In 日常, it's 33. ほんま is at 1,286, and in recorded everyday talk it's at 913. Leaving out the eight shows of Kansai comedians doesn't make the list better, so they stay in.
+**Dialect:** many TV comedians speak Kansai-ben, so I had every dialect word checked. 31 of them are among the first 10,000 places. In 日常, it's 33. ほんま is at 1,309, and in recorded everyday talk it's at 913. I also tested the first version without the eight shows of Kansai comedians. It was no better, so they stay in.
 
 ## What went in, and what stayed out
 
-Every show and channel was checked by hand. All names are in the [methods](spoken-frequency-dictionary-methods.md#4-youtube-18-of-68-channels).
+Every show and channel was checked by hand. All names are in the [methods](spoken-frequency-dictionary-methods.md#4-youtube-13-of-68-channels).
 
 | Source | In | Out | Why |
 |---|---|---|---|
-| YouTube on Jiten | 18 channels: ヒカル, ミニマリストしぶ, はじめしゃちょー, キオク的サンサク, and others | 50 channels | 19 teach Japanese, 17 lecture or explain, 8 have a script or are dubbed, 5 read aloud, 1 uses a computer voice |
-| TV on Jiten | 47 shows: テラスハウス, 相席食堂, 水曜日のダウンタウン, バチェラー, and others | Comedy on stage, sketches, documentaries with a narrator, re-enacted stories | They follow a script |
-| Dramas on Jiten | Everyday dramas | Crime, doctors, history, fantasy, action, and dubbed ones | Nobody talks like a detective at home |
-| TUBELEX | 5 of 15 topics | Gaming, how-to, news, education, science, and others | Gaming made the list worse in all 31 comparisons |
-| 日常 | Not as its own list | | 13 of its 14 titles are already in the lists above. Adding it changes the score by −0.11 |
-| YouTube V3 | | All of it | Adding it to TUBELEX changes the score by +0.06, which is nothing |
+| YouTube on Jiten | 13 channels: ヒカル, キオク的サンサク, はじめしゃちょー, QuizKnock, and others | 55 channels | 19 teach Japanese, 15 explain a topic, 8 have a script or are dubbed, 7 have automatic subtitles, 5 read aloud, 1 uses a computer voice |
+| TV on Jiten | 59 shows: テラスハウス, 相席食堂, 水曜日のダウンタウン, しゃべくり007, and others | Comedy on stage, sketches, documentaries with a narrator, re-enacted stories | They follow a script |
+| Dramas on Jiten | Everyday dramas | Crime, doctors, history, fantasy, action, and shows from other countries | Nobody talks like a detective at home, and the Japanese of foreign shows is a translation |
+| TUBELEX | | All of it | About half of its subtitles are copies of YouTube's automatic ones. Adding it would raise the score by about half a point |
+| 日常 | | The list as a whole | About a fifth of it is a channel with automatic subtitles. Adding it would raise the score by 0.4 points, and with one of the two judges that can be luck |
+| YouTube V3 | | All of it | Its file doesn't say who made the subtitles. Adding it would raise the score by 0.3 points, and that can be luck |
 
-**Why dramas are in:** they have a script, but people talk to each other in them. They bring words from private life that YouTube and TV hardly have: 入院, 給料, 引っ越し, 用事, 上司, 離婚. Without them, the score falls from 65.8 to 65.1, and 5 of the nine tests get worse by more than luck.
+**Why dramas are in:** they have a script, but people talk to each other in them. They bring words from private life that YouTube and TV hardly have: 入院, 給料, 引っ越し, 用事, 上司, 離婚. Without them, the score falls by about 1 point, and that is more than luck.
 
-**Why both YouTube and TV are in:** they do the same job. Without one of them, the score stays the same. Without both, it falls to 65.0. I keep both so that no single person or show counts too much.
+**Why both YouTube and TV are in:** without YouTube, the score falls by about 1 point too. Without TV, it only falls by 0.3, but I keep both so that no single person or show counts too much.
 
 ## Where I cut, and why
 
 | Cut | Where | Why |
 |---|---|---|
-| Year of the dramas | From 2010 | The accents in my pitch dictionaries describe about 2008 to 2021, and NINJAL's newer recordings are from 2016 to 2020. All years, since 2010, and since 2015 are a tie: alone 61.5, 61.4, 61.4, in the mix 65.9, 65.8, 65.8. So the year hardly matters, but the script does |
-| Votes of the dramas | 20% | Everything from 15 to 40% scores the same. So I took the small share |
-| Topics of TUBELEX | 5 of 15 | Everyday topics only, see above |
+| Year of the dramas | From 2010 | The accents in my pitch dictionaries describe about 2008 to 2021, and NINJAL's newer recordings are from 2016 to 2020. All years, since 2010, and since 2015 are a tie with 70.6 points each. So the year hardly matters, but the script does |
+| Votes of the dramas | 1 of 3 | Everything from half a vote to two votes scores the same. So each part gets one vote |
 | One list against the others | 4 times | It protects single words. The score doesn't need it |
 | The deck | 3,000 cards | See the next part |
 
@@ -134,19 +132,19 @@ Every show and channel was checked by hand. All names are in the [methods](spoke
 
 | Cards | They reach place | Of 100 words you hear, you know | Of 100 sentences, at most one word is new |
 |---:|---:|---:|---:|
-| 1,000 | 1,200 | 83 to 91 | 65 |
+| 1,000 | 1,200 | 83 to 90 | 65 |
 | 2,000 | 2,300 | 87 to 93 | 73 |
-| **3,000** | 3,500 | 89 to 95 | 77 |
+| **3,000** | 3,500 | 89 to 94 | 77 |
 | 4,000 | 4,700 | 90 to 95 | 80 |
-| 5,000 | 5,900 | 91 to 96 | 83 |
-| 8,000 | 9,500 | 93 to 97 | 88 |
-| 10,000 | 11,800 | 94 to 98 | 89 |
+| 5,000 | 5,900 | 91 to 96 | 82 |
+| 8,000 | 9,500 | 93 to 97 | 87 |
+| 10,000 | 11,800 | 94 to 97 | 89 |
 
 One card is one word with all its spellings. Particles, endings, names, numbers, and sounds like うん get no card. The smaller number comes from a strict count, the bigger one from a generous count.
 
 **My answer: 3,000 cards, then mining.**
 
-- The first 1,000 cards bring you to 83 to 91 of 100 words. The second 1,000 add about 3 more, the third about 2, the fourth about 1.
+- The first 1,000 cards bring you to 83 to 90 of 100 words. The second 1,000 add about 3 more, the third about 2, the fourth about 1.
 - 3,000 cards are enough to talk. In these recordings, one person uses only about 700 different words in 3,000 words of talk, and about 1,560 in 10,000.
 - 3,000 cards reach place 3,500 of the list.
 
@@ -175,23 +173,23 @@ A list of modern talk needs modern accents. In 2016, NHK printed lists of words 
 
 ## Limits
 
-1. **The newest slang can't be tested.** サブスク and 自撮り never come up in the recordings.
+1. **Some new words can't be tested.** 自撮り and スクショ come up in NINJAL's recordings, but サブスク, 陽キャ, 陰キャ, and リプ don't. The recordings end in 2020.
 2. **People on YouTube and TV know that others listen.** At home, うん and じゃん are much more common.
-3. **TUBELEX can't be checked video by video.** I could only choose its topics, so some of its videos follow a script.
+3. **Nobody read every subtitle.** For each YouTube channel, one to three videos were compared with YouTube's automatic text. For TV and dramas, only file names were checked. Most of them name Netflix, Amazon, or a TV station.
 4. **After place 5,000, nobody can check the order.** The recordings are too small for that.
-5. **A difference of less than about 0.8 points is luck.** Several mixes are as good as this one.
+5. **Small differences are luck.** Several mixes are as good as this one.
 6. **The judges helped to choose the recipe.** But a mix that does well with one judge also does well with the other.
 7. **Look at the words yourself.** Some script words such as わよ come a little too early.
 
 ## How AI was used
 
-I made the rules and the decisions: only talk, no learner channels, no lectures, only sources that I named. Claude checked the channels and shows, wrote the programs, ran the tests, and wrote this page.
+I made the rules and the decisions: only talk, no learner channels, no lectures, no automatic subtitles, only sources that I named. Claude checked the channels and shows, wrote the programs, ran the tests, and wrote this page.
 
 ## Credits
 
 - [Jiten](https://jiten.moe) made the YouTube, TV, and drama lists (CC BY-SA 4.0).
-- [TUBELEX](https://github.com/naist-nlp/tubelex) is by Adam Nohejl and others (BSD 3-Clause).
-- 日常 is by Mara. YouTube V3 comes from The Moe Way.
+- [TUBELEX](https://github.com/naist-nlp/tubelex) is by Adam Nohejl and others, 日常 is by Mara, and YouTube V3 comes from The Moe Way. All three were only tested.
+- The marks for dialect and slang come from [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html), by the Electronic Dictionary Research and Development Group.
 - The real conversations belong to [NINJAL](https://www2.ninjal.ac.jp/conversation/cejc.html). They were only the judge, and nothing from them is in the list.
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
