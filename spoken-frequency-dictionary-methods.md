@@ -407,7 +407,7 @@ The year matters, because the list should fit the accents that go with it.
 | Wadoku | 18 of 38 (47 %) | 26 of 68 | 96.7 % |
 | **大辞林 4** | **19 of 36 (53 %)** | 25 of 66 | 97.1 % |
 
-So 大辞林 really is outdated: it keeps about half of the accents that NHK took out. Wadoku too. NHK, 三省堂, 新明解, and 大辞泉 are the right four. 三省堂 has few of the new accents because it mostly prints only one accent for a word. 新選国語 is a good helper. The last column comes from an earlier comparison of these dictionaries (`discovery/dictionary scrape/NOTES.md`).
+So 大辞林 really is outdated: it keeps about half of the accents that NHK took out. Wadoku too. NHK, 三省堂, 新明解, and 大辞泉 are the right four. 三省堂 has few of the new accents because it mostly prints only one accent for a word. 新選国語 is a good helper. The last column comes from an earlier comparison of these dictionaries.
 
 ## 16. What didn't work, and mistakes on the way
 
@@ -416,7 +416,7 @@ So 大辞林 really is outdated: it keeps about half of the accents that NHK too
 - **Only newer dramas.** 2015 was a guess. The test showed that the year hardly matters.
 - **Two wrong shows.** ラブドワン was in the first TV list, but it's a scripted drama. 家、ついて行ってイイですか was in the second one, but Jiten only has the acted version of 2021. Both went out.
 - **A wrong number.** An early report said that TUBELEX has 30,550 Japanese channels. Right is 25,207.
-- **Blocked by Jiten.** About 45 pages were opened too fast in one night. Jiten then answered with error 418 and blocked the address of the VPN. Another address solved it. Since then: one page at a time, with a break, and no programs.
+- **Too fast for Jiten.** About 45 pages were opened too fast in one night, and Jiten blocked the connection (error 418). Since then: one page at a time, with a break, and no programs.
 - **Closing in on tiny differences.** Mixes less than 0.8 apart are a tie. So the last choice was made by the rule "without a script first", not by the second digit.
 
 ## 17. What nobody can test

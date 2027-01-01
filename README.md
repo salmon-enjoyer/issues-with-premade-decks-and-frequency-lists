@@ -25,6 +25,7 @@ I wanted a premade Anki deck for everyday spoken Japanese.<br>These pages show h
 | Article | What you find there |
 |---|---|
 | 🗣️ **[Spoken frequency dictionary](spoken-frequency-dictionary.md)** | New: the best order for everyday talk, and how many cards it takes |
+| 📰 **[Spoken list update](spoken-frequency-dictionary-update.md)** | New: the result on one page, with every channel and show |
 | 🧪 **[Methods](spoken-frequency-dictionary-methods.md)** | New: every source, test, show, and channel behind it |
 | 📊 **[Spoken frequency list](spoken-frequency-list.md)** | How everyday words were put in order |
 | 🗂️ **[Vocabulary deck](vocabulary-deck.md)** | How its words and cards were chosen |

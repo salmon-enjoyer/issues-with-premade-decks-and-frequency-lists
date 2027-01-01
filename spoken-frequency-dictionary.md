@@ -6,7 +6,7 @@
 
 Which words do Japanese people say most when they just talk?<br>How I mixed, tested, and built a list for that.
 
-🗃️ **[Front page](README.md)** · 🧪 **[Methods](spoken-frequency-dictionary-methods.md)** · 📊 **[Older list](spoken-frequency-list.md)** · 🗂️ **[Vocabulary deck](vocabulary-deck.md)**
+🗃️ **[Front page](README.md)** · 📰 **[Update](spoken-frequency-dictionary-update.md)** · 🧪 **[Methods](spoken-frequency-dictionary-methods.md)** · 📊 **[Older list](spoken-frequency-list.md)** · 🗂️ **[Vocabulary deck](vocabulary-deck.md)**
 
 </div>
 
@@ -120,7 +120,7 @@ Every show and channel was checked by hand. All names are in the [methods](spoke
 
 | Cut | Where | Why |
 |---|---|---|
-| Year of the dramas | From 2010 | The accents in my pitch dictionaries describe about 2008 to 2021, and the real conversations are from 2016 to 2020. All years, since 2010, and since 2015 are a tie: alone 61.5, 61.4, 61.4, in the mix 65.9, 65.8, 65.8. So the year hardly matters. The script does |
+| Year of the dramas | From 2010 | The accents in my pitch dictionaries describe about 2008 to 2021, and NINJAL's newer recordings are from 2016 to 2020. All years, since 2010, and since 2015 are a tie: alone 61.5, 61.4, 61.4, in the mix 65.9, 65.8, 65.8. So the year hardly matters. The script does |
 | Votes of the dramas | 20 % | Everything from 15 to 40 % scores the same. So I took the small share |
 | Topics of TUBELEX | 5 of 15 | Everyday topics only, see above |
 | One list against the others | 4 times | It protects single words. The score doesn't need it |
