@@ -23,11 +23,11 @@ The new spoken list beats 日常 in all nine tests.<br>The whole result on one p
 
 ## In short
 
-- **8,184 mixes tried.** No other one is clearly better.
-- **3,000 Anki cards are enough.** Then mine.
-- **2010** is the first year of the dramas.
+- I tried 8,184 mixes, and no other one is clearly better.
+- 3,000 Anki cards are enough. After that, mine.
+- The dramas start in 2010.
 
-This is the best mix, five votes in all:
+This is the best mix. It has five votes:
 
 | Part | Votes | What's in it | Script |
 |---|---:|---|---|
@@ -36,7 +36,7 @@ This is the best mix, five votes in all:
 | TUBELEX | 2 | 5 everyday topics of YouTube | Mostly no |
 | Dramas | 1 | 1,579 since 2010 | Yes |
 
-So 80 % of the votes go to talk without a script, and 20 % to dramas.
+So 80% of the votes go to talk without a script, and 20% to dramas.
 
 On this page:
 
@@ -53,7 +53,7 @@ On this page:
 
 ## How good it is
 
-NINJAL recorded people while they chatted. Of the 3,000 words they say most, so many of 100 are among the first 3,000 of each list:
+NINJAL recorded people while they chatted. The table takes the 3,000 words they say most and shows how many of every 100 are also among the first 3,000 of each list.
 
 | List | Of 100 words |
 |---|---:|
@@ -65,9 +65,9 @@ About 73 is the most a list can reach: that is how far two such recordings agree
 
 ## Every mix was tried
 
-Thirteen lists, all 8,184 mixes, and 1,647 ways to share the votes. The best mix scores 66.1, this one 65.8, 日常 61.0. Under about 0.8 points is luck, so I took the mix that follows my rules best.
+I tried all 8,184 mixes of thirteen lists, and 1,647 ways to share the votes. The best mix scores 66.1, this one 65.8, and 日常 61.0. A difference of less than about 0.8 points is luck, so I took the mix that follows my rules best.
 
-What each part does shows when it's left out:
+To see what each part does, I left parts out:
 
 | Left out | Score | Clearly worse in |
 |---|---:|---:|
@@ -77,23 +77,23 @@ What each part does shows when it's left out:
 | Only YouTube | 65.8 | 0 of 9 tests |
 | Only TV | 65.9 | 0 of 9 tests |
 
-- **YouTube and TV** do the same job. I kept both, so that no single person or show counts too much.
-- **日常 and YouTube V3** add nothing on top. 13 of the 14 titles in 日常 are in my lists already.
+- YouTube and TV do the same job. I kept both so that no single person or show counts too much.
+- 日常 and YouTube V3 add nothing. 13 of the 14 titles in 日常 are already in my lists.
 
 ## TUBELEX: how it was done
 
 1. **Only five of its 15 topics:** people, entertainment, comedy, travel, and pets. That leaves 41,712 videos from 12,308 channels.
-2. **Each topic counts the same.** Otherwise the big ones decide.
-3. **Gaming is out.** It lifts 敵, 攻撃, and 武器. With it, the list was worse in all 31 comparisons.
-4. **Learner words are out.** They sit in the topic Education.
+2. **Each topic counts the same.** Otherwise the big ones would decide.
+3. **Gaming is out.** It pushes up 敵, 攻撃, and 武器. With it, the list was worse in all 31 comparisons.
+4. **Learner words are out.** They are in the topic Education.
 5. **No vote where it can't know the word.** It cuts お酒 into お + 酒, and it has no readings for words like 市.
-6. **Two votes.** It has 57 million words of talk, the 18 YouTube channels have 4.8 million. Without it, the list gets clearly worse.
+6. **It gets two votes.** It has 57 million words of talk, and the 18 YouTube channels have 4.8 million. Without it, the list gets clearly worse.
 
-Its videos can't be checked one by one, only its topics can be chosen. So some of them follow a script.
+I could only choose its topics, not check its videos one by one. So some of them follow a script.
 
 ## YouTube: 18 channels in, 50 out
 
-All 68 channels on Jiten were sorted by what the person does in the videos. For each channel with free talk, at least one transcript was read. In is who talks freely.
+All 68 channels on Jiten were sorted by what the person does in the videos. The channels where people talk freely are in, and at least one transcript of each was read.
 
 **In (18), with thousands of words:** ミニマリストしぶ (1,183), ヒカル (779), キオク的サンサク (604), はじめしゃちょー (490), 鈴木優香 (469), YKKゆかこ (346), 独ヲタ女子 (285), SILENT HILL f を本人がやります (98), inakamon (85), セトカンちゃんねる (84), ゾゾゾ (84), すしらーめん《りく》 (72), やまのぼり日記 (66), キヨ。 (52), おふとんのなかで (40), 月曜日のユキ (36), 月ノ美兎 (33), kson ONAIR (16)
 
@@ -107,13 +107,13 @@ All 68 channels on Jiten were sorted by what the person does in the videos. For 
 
 ## TV: 47 shows without a script
 
-About 150 titles were looked at, and Jiten's page of every show that is in was read.
+About 150 titles were looked at. For every show that is in, Jiten's page was read.
 
 **In (47):** 相席食堂, あいのり, あいの里, いろはに千鳥, &TEAM学園, ARASHI's Diary, 有吉ゼミ, 有吉の壁, イッテQ, 内村さまぁ～ず, オードリーさん、ぜひ会ってほしい人がいるんです, オフライン ラブ, ガキの使い, 月曜から夜ふかし, The Golden Combi, 水曜どうでしょう, 水曜日のダウンタウン, たけし城, 千鳥かまいたちアワー, 千鳥の鬼レンチャン, timelesz project (2), 鉄腕DASH, テラスハウス (6), ドキュメンタル, 土曜スタジオパーク, にけつッ!!, ニノさん, はじめてのおつかい, バチェラー, バチェロレッテ, Final Draft, ぶらり途中下車の旅, ボーイフレンド, 満天☆青空レストラン, 吉田類の北海道港町めぐり, 吉田類北海道ぶらり街めぐり, Love Is Blind: Japan, ラブ トランジット, ラヴ上等, REA(L)OVE, ロンドンハーツ
 
 **Out on purpose:**
 
-- **Scripted or rehearsed:** ラブドワン, 住住, バカンスの法則, 地球の歩き方, M-1, 吉本新喜劇, がんばれ！TEAM NACS, その「おこだわり」、私にもくれよ!!, クリエイターズ・ファイル. Some of them only look like a real show.
+- **Scripted or rehearsed:** ラブドワン, 住住, バカンスの法則, 地球の歩き方, M-1, 吉本新喜劇, がんばれ！TEAM NACS, その「おこだわり」、私にもくれよ!!, クリエイターズ・ファイル. Some of them only look like real shows.
 - **Narrated or acted out again:** 世界仰天ニュース, THE突破ファイル, NHK's documentaries, and 家、ついて行ってイイですか, because Jiten only has the acted version.
 - **Explain things:** 和風総本家, 所さんの目がテン!, 所さん！事件ですよ, カズレーザーと学ぶ。, 歴史探偵, ダーウィンが来た！
 - **Other reasons:** ポケモンゲット☆TV (for children), The Masked Singer Japan (song lyrics), 罵倒村 (insults are the game), GOING SEVENTEEN, Abnormal Summit, and Ugly Delicious (not Japanese), ザ・コメデュアル and 他人のSEXで生きてる人々 (no description on Jiten)
@@ -128,11 +128,11 @@ About 150 titles were looked at, and Jiten's page of every show that is in was r
 
 **Which dramas are out:** crime, detectives, police, yakuza, doctors, politics, military, history, samurai, mystery, thriller, horror, fantasy, sci-fi, action, adventure, and everything that isn't Japanese.
 
-**Why dramas at all?** People talk to each other in them. They bring 入院, 給料, 引っ越し, 用事, 上司, and 離婚, which YouTube and TV hardly have. The price: script words such as わよ stand a little too early.
+**Why dramas are in:** people talk to each other in them, and they bring 入院, 給料, 引っ越し, 用事, 上司, and 離婚, which YouTube and TV hardly have. In return, script words such as わよ come a little too early.
 
 ## Kansai-ben: the comedy shows are fine
 
-350 words that JMdict marks as nothing but dialect were looked up. 27 of them are among the first 10,000, in 日常 it's 33. Without eight shows of Kansai comedians the list isn't better, so they stay.
+I had 350 words looked up that JMdict marks only as dialect. 27 of them are among the first 10,000. In 日常, it's 33. Leaving out eight shows of Kansai comedians doesn't make the list better, so they stay.
 
 | Word | In real talk | New list | 日常 |
 |---|---:|---:|---:|
@@ -145,7 +145,7 @@ Only おもろい is clearly too high. Nothing from Hokkaido, Tohoku, Kyushu, or
 
 ## How many cards: about 3,000
 
-Of 100 words that people say, you know so many. The smaller number is the strict count, the bigger one the kind count.
+The table shows how many of 100 words that people say you know. The smaller number comes from a strict count, the bigger one from a generous count.
 
 | Cards | You know |
 |---:|---:|
@@ -158,18 +158,18 @@ Of 100 words that people say, you know so many. The smaller number is the strict
 
 **Why stop there:**
 
-- The second 1,000 cards add about 3 of 100 words, the third about 2, the fourth about 1. Mining is better then.
-- One person in the recordings uses only about 700 different words in 3,000 words said.
-- Studies of other languages fit: [2,000 to 3,000 word families](https://www.cambridge.org/core/journals/language-teaching/article/how-much-vocabulary-is-needed-to-use-english-replication-of-van-zeeland-schmitt-2012-nation-2006-and-cobb-2007/1D217A56A2E0056E67802A6A8360FDDE) to follow everyday talk, [about 4,000 words](https://dare.uva.nl/id/027fe1d1-bb7a-4b8e-bfd5-2e80090b430c) to speak at B1. Mining brings the rest.
+- The second 1,000 cards add about 3 of 100 words, the third about 2, the fourth about 1. After that, mining is better.
+- In the recordings, one person uses only about 700 different words in 3,000 words of talk.
+- Studies of other languages fit this: [2,000 to 3,000 word families](https://www.cambridge.org/core/journals/language-teaching/article/how-much-vocabulary-is-needed-to-use-english-replication-of-van-zeeland-schmitt-2012-nation-2006-and-cobb-2007/1D217A56A2E0056E67802A6A8360FDDE) to follow everyday talk, [about 4,000 words](https://dare.uva.nl/id/027fe1d1-bb7a-4b8e-bfd5-2e80090b430c) to speak at B1. Mining brings the rest.
 
 **How long it takes:**
 
-- 10 new cards a day: 10 months.
-- 20 new cards a day: 5 months, with [about 200 reviews a day](https://docs.ankiweb.net/deck-options.html#new-cardsday).
+- With 10 new cards a day, it takes 10 months.
+- With 20 new cards a day, it takes 5 months, with [about 200 reviews a day](https://docs.ankiweb.net/deck-options.html#new-cardsday).
 
 ## Pitch dictionaries: 大辞林 is outdated
 
-In 2016, NHK took out old accents. So many of them are still printed in:
+In 2016, NHK took out old accents. The table shows how many of them each dictionary still prints.
 
 | Dictionary | Came out | Old accents |
 |---|---|---:|
@@ -181,16 +181,16 @@ In 2016, NHK took out old accents. So many of them are still printed in:
 | Wadoku | accents [since 2005](https://wadoku.de/wiki/display/WAD/Wadoku+Projekt) | 18 of 38 |
 | **大辞林 4** | [2019](https://nlab.itmedia.co.jp/cont/articles/3297534/) | **19 of 36** |
 
-My four are the right ones: NHK, 三省堂, 新明解, and 大辞泉. 新選国語 is a good helper. 大辞林 and Wadoku keep about half of the old accents.
+My four are the right ones: NHK, 三省堂, 新明解, and 大辞泉. 新選国語 is a good addition. 大辞林 and Wadoku keep about half of the old accents.
 
-The NHK link is NHK's own article. It only lies on a server of the University of Tokyo.
+The NHK link is NHK's own article. It is only hosted on a server of the University of Tokyo.
 
 ## Good to know
 
 - **The newest slang can't be tested.** サブスク and 自撮り never come up in the recordings.
-- **Behind about place 5,000** nobody can check the order.
-- **It counts differently from 日常.** 日常 gives each reading a number, this list gives each word one number. So its first 20,000 hold about 15 % more words.
-- **Three words were repaired** that Jiten counts wrong or under another word: ママ, ぶっちゃけ, and でしょ. In Jiten's new data, ママ stands at 19,890 on YouTube.
+- **After about place 5,000,** nobody can check the order.
+- **It counts differently from 日常.** 日常 gives each reading its own number. This list gives each word one number, so its first 20,000 hold about 15% more words.
+- **I fixed three words** that Jiten counts wrong or under another word: ママ, ぶっちゃけ, and でしょ. In Jiten's new data, ママ is at 19,890 on YouTube.
 
 Sources and licences: see the [credits](spoken-frequency-dictionary.md#credits).
 

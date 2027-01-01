@@ -14,7 +14,7 @@ How the grammar lists of Bunpro and Nihongokyoshi became one list<br>of 1,003 di
 
 **Who it's for:** learners who want one grammar list without repeats, and anyone who wants to check or copy the method.
 
-**Status:** stopped on December 29th, 2026. The list is finished, but the cards were never made. The [front page](README.md) says why.
+**Status:** I stopped on December 29th, 2026. The list is finished, but I never made the cards. The [front page](README.md) says why.
 
 **Last updated:** December 29th, 2026
 
@@ -35,20 +35,18 @@ How the grammar lists of Bunpro and Nihongokyoshi became one list<br>of 1,003 di
 | Only on Nihongokyoshi | 63 |
 | Small words of the frequency list that neither list has | 35 |
 | **Points in the grammar list** | **1,038** |
-| Words of the frequency list behind them | 1,366 |
+| Words of the frequency list that come after the points | 1,366 |
 
 ## All rules
 
-1. **Points.** Every lesson of Bunpro and every entry of Nihongokyoshi is in the list. No other grammar list is used.
-2. **One point.** Two entries are one point if form and meaning are the same, or if one of the lists teaches them together.
-3. **Order.** Only the JLPT levels of the two lists decide. If they differ, the point stands between them. Inside a level, the order follows Bunpro's lessons.
-4. **Small words.** 35 small words of the frequency list are grammar, but neither grammar list has them. Each one has a full entry of its own. They stand at the end with the tag "no JLPT level".
+1. **Points.** The list has every Bunpro lesson and every Nihongokyoshi entry, and nothing from any other grammar list.
+2. **One point.** Two entries are one point if they have the same form and meaning, or if one of the lists teaches them together.
+3. **Order.** Only the JLPT levels of the two lists count. If they differ, the point goes between them. Within a level, the order follows Bunpro's lessons.
+4. **Small words.** 35 small words of the frequency list are grammar, but neither grammar list has them. Each one has its own full entry at the end, with the tag "no JLPT level".
 5. **English.** The meaning comes from Bunpro's dictionary, then from JMdict. AI wrote the rest, and the list marks it.
-6. **Words of the frequency list.** A word that a grammar point teaches keeps its place there with a flag. It is in this list too, sorted by type and with the name of the point. A real word such as 必要 also keeps its vocabulary card. A small grammar word such as けど doesn't.
-7. **Cards.** Grammar gets a deck of its own. If a point has several forms, each form gets a card, such as るところだ, たところだ and ているところだ.
-8. **Updates.** There are no more. This is the last version of the list.
-
-The sections below explain the rules and give examples.
+6. **Words of the frequency list.** If a grammar point teaches a word, the word keeps its place in the frequency list and gets a flag. It is in this list too, sorted by type and with the name of the point. A real word such as 必要 also keeps its vocabulary card. A small grammar word such as けど doesn't.
+7. **Cards.** Grammar gets its own deck. If a point has several forms, such as るところだ, たところだ and ているところだ, each form gets a card.
+8. **Updates.** None. This is the last version of the list.
 
 ## Sources
 
@@ -62,24 +60,24 @@ The sections below explain the rules and give examples.
 
 ## What counts as one point
 
-Two entries are one point when form and meaning are the same. They are also one point when one of the lists teaches them together. Two lessons of the same list stay apart, unless the other list joins them.
+Two entries are one point when they have the same form and meaning, or when one of the lists teaches them together. Two lessons of the same list stay apart unless the other list joins them.
 
 | Example | Result |
 |---|---|
-| Bunpro has たほうがいい and ないほうがいい, Nihongokyoshi teaches them in one entry | One point |
-| Bunpro has うちに and ないうちに, Nihongokyoshi teaches them in one entry | One point |
+| Bunpro has たほうがいい and ないほうがいい. Nihongokyoshi teaches them in one entry | One point |
+| Bunpro has うちに and ないうちに. Nihongokyoshi teaches them in one entry | One point |
 | Nihongokyoshi has two entries for ものだ, one for "should, naturally" and one for deep feeling | Two points, each with a label |
 | Bunpro has a lesson for だ, one for です and one for だった | Three points, because Nihongokyoshi doesn't join them |
 
 ## The order
 
-The order uses only the JLPT levels of the two lists. Nobody counted how often the grammar is used, so it isn't a real frequency.
+The order uses only the JLPT levels of the two lists. Nobody counted how often people use the grammar, so this isn't a real frequency order.
 
-1. If the two levels differ, the point stands between them. N4 on one list and N3 on the other gives N4/N3.
+1. If the two levels differ, the point goes between them. N4 on one list and N3 on the other gives N4/N3.
 2. If one list doesn't have the point, the other list decides.
 3. Points of the same level follow Bunpro's lesson order. Points that only Nihongokyoshi has come last in their level.
 4. Points without a JLPT level and Kansai dialect come after N1.
-5. 35 small words of the frequency list, such as かよ and わい, are grammar too, but neither list has them. They stand at the very end with the tag "no JLPT level", in the order of the frequency list.
+5. 35 small words of the frequency list, such as かよ and わい, are grammar too, but neither list has them. They come at the very end with the tag "no JLPT level", in the order of the frequency list.
 
 | Level | Points |
 |---|---:|
@@ -110,7 +108,7 @@ AI also wrote the short labels in 84 names, such as ものだ (should, naturally
 
 ## Words that the grammar already teaches
 
-Many grammar points are also words in the frequency list. Such a word gets a flag there. There are three cases.
+Many grammar points are also words in the frequency list, and these words get a flag there. There are three cases.
 
 | Case | Example | Vocabulary card |
 |---|---|---|
@@ -133,7 +131,7 @@ A word isn't covered when the grammar teaches only one of its uses. 出す "to t
 | Words that have another flag, such as a number or a suffix | 22 |
 | Words with only one use covered, not flagged for it | 112 |
 
-The 1,401 words of the first four rows are in the grammar list too. 35 of them are the small words, and the other 1,366 stand behind the points. They are sorted by type, and each one names the point that teaches it.
+The real words, the small grammar words, and the words plus grammar are in the grammar list too, 1,401 in all. 35 of them are points of their own. The other 1,366 come after the points, sorted by type, and each one names the point that teaches it.
 
 | Type of word | Words |
 |---|---:|
@@ -153,25 +151,25 @@ The 1,401 words of the first four rows are in the grammar list too. 35 of them a
 
 ## Checks
 
-- Another program reads the finished list and compares it with both websites. Every lesson and every entry is there, and every level is the same.
+- Another program compared the finished list with both websites. Every lesson and every entry is there, with the same level.
 - Five AI readers that hadn't made the list checked it.
 - One of them compared all points of the two lists. No match between the lists was wrong. Five pairs became one point, and one point was split in two.
-- Two read the first 814 words that were marked as covered. 741 were right. 36 fitted another grammar point better, 5 were wrong, and both groups were corrected. In 32 they saw only one use covered. After a second look, 20 of these went back to the vocabulary deck and 12 stayed covered.
-- Two read all words without a flag and named covered words that were missed. After a second look, 404 of them got a flag.
+- Two read the first 814 words that were marked as covered. 741 were right. 36 fitted another grammar point better and 5 were wrong, and all of these were corrected. For the other 32, they saw that the grammar covers only one use. After a second look, 20 of these went back to the vocabulary deck and 12 stayed covered.
+- Two read all words without a flag and named the covered words that had been missed. After a second look, 404 of them got a flag.
 
 ## All gaps
 
 | Gap | Size | What happens with it |
 |---|---:|---|
-| Nobody counted how often the grammar is used. Points of the same level stand in the order of Bunpro's lessons | all points | It stays, because the order uses only the levels |
-| The two lists give different levels | 117 | The point stands between the two levels |
-| Only one list has the point, so nothing confirms its level | 566 | The one level decides |
-| Points without a JLPT level | 71 | They stay at the end |
+| Nobody counted how often people use the grammar. Points of the same level follow the order of Bunpro's lessons | all points | It stays, because the order uses only the levels |
+| The two lists give different levels | 117 | The point goes between the two levels |
+| Only one list has the point, so nothing confirms its level | 566 | That one level decides |
+| Points without a JLPT level | 71 | They come at the end |
 | AI wrote the meaning | 50 | The list marks them, so they can be checked |
 | AI wrote the short label in the name | 84 | The list marks them too |
-| Which words a point teaches was decided by reading | 1,366 | They can be checked in the list, because each word names its point |
+| Which words a point teaches was decided by reading | 1,366 | You can check them in the list, because each word names its point |
 | The grammar teaches only one use of the word | 112 | These words keep their vocabulary card |
-| Both websites were read on December 28th, 2026 | all points | They must be read again when they change |
+| Both websites were read on December 28th, 2026 | all points | They have to be read again when they change |
 | Example sentences and pictures | 1,038 missing | They were never made |
 | Cards | 1,038 missing | They were never made |
 
