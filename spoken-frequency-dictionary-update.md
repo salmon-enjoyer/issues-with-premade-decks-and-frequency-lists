@@ -4,7 +4,7 @@
 
 # 📰 Spoken List Update
 
-The third version of the spoken list, without automatic subtitles.<br>The whole result on one page, with every channel and show.
+The fourth version of the spoken list, without automatic subtitles.<br>The whole result on one page, with every channel and show.
 
 🗃️ **[Front page](README.md)** · 🗣️ **[Spoken frequency dictionary](spoken-frequency-dictionary.md)** · 🧪 **[Methods](spoken-frequency-dictionary-methods.md)**
 
@@ -14,7 +14,7 @@ The third version of the spoken list, without automatic subtitles.<br>The whole 
 
 **Status:** the list is called 口語 and is ready as a file for Yomitan: [口語.zip](口語.zip).
 
-**Last updated:** January 1st, 2027
+**Last updated:** January 2nd, 2027
 
 > [!NOTE]
 > Made with Claude (AI), which also wrote this page. See [How AI was used](spoken-frequency-dictionary.md#how-ai-was-used).
@@ -23,16 +23,18 @@ The third version of the spoken list, without automatic subtitles.<br>The whole 
 
 ## In short
 
-- The list has three parts with one vote each: YouTube, TV, and dramas.
+- The list is made of YouTube, TV, and dramas, in five groups.
 - YouTube's automatic subtitles, channels for learners, and lectures are out.
 - It is closer to real talk than 日常, with 71.1 points against 68.0.
 - 3,000 Anki cards are enough. After that, mine.
 
 | Part | Votes | What's in it | Script |
 |---|---:|---|---|
-| YouTube | 1 | 13 channels | No |
-| TV | 1 | 59 shows | No |
-| Dramas | 1 | 1,579 since 2010 | Yes |
+| YouTube, groups | 0.5 | 7 channels | No |
+| YouTube, one person | 0.3 | 6 channels | No |
+| TV | 0.5 | 59 shows | No |
+| TV on the road | 0.5 | 14 of the 59 shows | No |
+| Dramas | 1.25 | 1,579 since 2010 | Yes |
 
 On this page:
 
@@ -51,6 +53,12 @@ On this page:
 
 ## What is new in this version
 
+**Fourth version:**
+
+- **Smaller groups, same shows and channels.** YouTube is split into groups and single people. The 14 TV shows that are filmed out on the road count more, because people on the street talk in them too.
+- **The gain is small.** Common words of real talk come about 2.5% earlier. The score is the same, 71.1, and 111 of the first 3,000 words change.
+- **With 3,000 cards,** you know the same 94.4 of 100 words with one judge, and a little more with the other.
+
 **Third version:**
 
 - **Action words stand a little further back,** such as 勝つ, 完成, and 登場. Videos, shows, and dramas use them more than people at home do. The score went from 70.7 to 71.1, and that is more than luck.
@@ -65,7 +73,7 @@ On this page:
 - **12 TV shows are new,** for example しゃべくり007 and ブラタモリ.
 - **The test is fairer.** It now cuts long words first, because the recordings are counted in short pieces.
 
-The second version scores 1 point less than the first one, and the third one 0.6 points less, because it has less text. With 3,000 cards, you don't notice that: you know 94.4 of 100 words instead of 94.6.
+The second version scores 1 point less than the first one, and the third and fourth ones 0.6 points less, because it has less text. With 3,000 cards, you don't notice that: you know 94.4 of 100 words instead of 94.6.
 
 ## How good it is
 
@@ -77,7 +85,8 @@ NINJAL recorded people while they chatted. The score shows how many of 100 words
 | Jiten (YouTube) | 70.6 | Yes |
 | The first version | 71.7 | Yes |
 | The second version | 70.7 | No |
-| **The third version** | **71.1** | **No** |
+| The third version | 71.1 | No |
+| **The fourth version** | **71.1** | **No** |
 
 Two such recordings agree with each other on 73.6 of 100 words. So the list is nearly as close to them as they are to each other.
 
@@ -89,11 +98,11 @@ I tried all 8,184 mixes of thirteen lists, and 1,647 ways to share the votes.
 |---|---:|---|
 | The best of all: 日常, all of YouTube, dramas, TUBELEX | 72.2 | No, it has learner channels and automatic subtitles |
 | The best without learner channels: 日常, dramas, TUBELEX | 71.9 | No, it has automatic subtitles |
-| **The parts of this list, one vote each** | **70.6** | **Yes** |
+| **The parts of the second version, one vote each** | **70.6** | **Yes** |
 | The middle of all mixes | 71.0 | |
 | The worst | 65.6 | |
 
-So my rules cost 1.6 points. Of the mixes that follow them, no other one is clearly better than this one. The finished file scores 71.1 instead of 70.6, because three words are fixed by hand and action words stand further back.
+So my rules cost 1.6 points. Of these mixes, no other one that follows my rules is clearly better. The fourth version came later, with groups that weren't in this test. The finished file scores 71.1 instead of 70.6, because three words are fixed by hand and action words stand further back.
 
 To see what each part does, I left parts out:
 
@@ -115,7 +124,8 @@ JMdict marks words as colloquial, slang, net slang, and abbreviations. A mark do
 | 日常 | 75 |
 | Jiten (YouTube) | 78 |
 | The first version | 83 |
-| **The third version** | **82** |
+| The third version | 82 |
+| **The fourth version** | **81** |
 
 Only the lead over 日常 is more than luck.
 
@@ -123,13 +133,13 @@ The places of seven newer words:
 
 | Word | NINJAL | New list | 日常 |
 |---|---:|---:|---:|
-| 自撮り | 7,460 | 6,437 | 9,189 |
-| スクショ | 5,687 | 15,494 | 10,439 |
-| サブスク | | 16,805 | 12,226 |
-| 陽キャ | | 17,056 | 9,488 |
-| 陰キャ | | 18,176 | 10,866 |
-| リプ | | 24,754 | 9,825 |
-| マイナンバーカード | | 92,163 | 16,517 |
+| 自撮り | 7,460 | 6,737 | 9,189 |
+| スクショ | 5,687 | 16,381 | 10,439 |
+| サブスク | | 17,845 | 12,226 |
+| 陽キャ | | 19,353 | 9,488 |
+| 陰キャ | | 18,739 | 10,866 |
+| リプ | | 34,880 | 9,825 |
+| マイナンバーカード | | 98,479 | 16,517 |
 
 - NINJAL's recordings end in 2020. サブスク, 陽キャ, 陰キャ, and リプ never come up in them, and マイナンバーカード is cut into three words. So nobody can say which list is right about these five.
 - NINJAL counts short pieces. So most words are about 2.4 times further back in this list than in NINJAL's.
@@ -209,14 +219,14 @@ Jiten has no label for shows without a script. So I had the names of 420 titles 
 
 ## Kansai-ben: the comedy shows are fine
 
-I had 350 words looked up that JMdict marks only as dialect. 31 of them are among the first 10,000. In 日常, it's 33. I also tested the first version without eight shows of Kansai comedians. It was no better, so they stay.
+I had 350 words looked up that JMdict marks only as dialect. 30 of them are among the first 10,000. In 日常, it's 33. I also tested the first version without eight shows of Kansai comedians. It was no better, so they stay.
 
 | Word | In real talk | New list | 日常 |
 |---|---:|---:|---:|
-| めっちゃ | 239 | 168 | 97 |
-| ほんま | 913 | 1,309 | 187 |
-| しんどい | 2,209 | 1,431 | 1,295 |
-| アホ | 1,890 | 2,628 | 2,092 |
+| めっちゃ | 239 | 198 | 97 |
+| ほんま | 913 | 1,581 | 187 |
+| しんどい | 2,209 | 1,442 | 1,295 |
+| アホ | 1,890 | 2,559 | 2,092 |
 
 Only おもろい is clearly too high. Nothing from Hokkaido, Tohoku, Kyushu, or Okinawa is among the first 10,000.
 

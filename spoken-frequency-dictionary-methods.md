@@ -14,9 +14,9 @@ Every source, every test, every show, and every channel<br>behind the spoken fre
 
 **Who it's for:** anyone who wants to check the numbers, copy the method, or build the list again.
 
-**Status:** complete for the third version of the list, January 1st, 2027. Parts 4 to 12 were tested with the recipe before action words moved back, so this list has 70.6 or 70.7 there. Part 13 has the numbers of the finished file, and parts 20 and 21 say what came last.
+**Status:** complete for the fourth version of the list, January 2nd, 2027. Parts 1 to 23 describe the third version and the way to it. Part 24 says what changed in the fourth. Parts 4 to 12 were tested with the recipe before action words moved back, so this list has 70.6 or 70.7 there. Part 13 has the numbers of the finished file, and parts 20 and 21 say what came last.
 
-**Last updated:** January 1st, 2027
+**Last updated:** January 2nd, 2027
 
 > [!NOTE]
 > Made with Claude (AI), which also wrote this page. See [How AI was used](spoken-frequency-dictionary.md#how-ai-was-used).
@@ -48,6 +48,7 @@ On this page:
 - [21. What was tried after that](#21-what-was-tried-after-that)
 - [22. A sharper test](#22-a-sharper-test)
 - [23. A night of more ideas](#23-a-night-of-more-ideas)
+- [24. The fourth version: smaller groups](#24-the-fourth-version-smaller-groups)
 
 ## 1. The goal and the rules
 
@@ -769,5 +770,48 @@ More TV shows don't help anymore. More YouTube channels do. So ボクらの時�
 **The YouTube channels got a second check.** 27 of the 53 new channels had only one tested video. Four of them failed now: three had a copy of the automatic subtitles in another video, and one has text that looks like it came from another speech program. Two have no second video to test. So **49 channels are left, 47 of them with two videos tested.** This shows that one video isn't enough.
 
 **What this means.** The sources that are here are used up. New YouTube channels are the only thing left to try.
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+## 24. The fourth version: smaller groups
+
+2 January 2027. The shows and channels are the same. Only the groups are smaller, and every group has its own votes.
+
+| Group | Votes |
+|---|---:|
+| YouTube, 7 channels of groups | 0.5 |
+| YouTube, 6 channels of one person | 0.3 |
+| TV, all 59 shows | 0.5 |
+| TV, 14 of these shows that are out on the road | 0.5 |
+| Dramas since 2010 | 1.25 |
+
+The 14 shows are 相席食堂, いろはに千鳥, イッテQ, 鉄腕DASH, 水曜どうでしょう, ブラタモリ, ぶらり途中下車の旅, 満天☆青空レストラン, 吉田類の北海道港町めぐり, 吉田類北海道ぶらり街めぐり, はじめてのおつかい, 笑ってコラえて!, 月曜から夜ふかし, and オードリーさん、ぜひ会ってほしい人がいるんです. In them, people on the street talk too.
+
+**The fourth version against the third:**
+
+| Test | Judge 1 | Judge 2 |
+|---|---:|---:|
+| Place | 2.6% better | 2.4% better |
+| Talk known, words of 100 | +0.07 | +0.08 |
+| Talk known per Anki card, words of 100 | +0.05 | +0.27 |
+| Score of the finished file | 72.7, the same | 69.5, the same |
+
+- **The gain is small.** The old score is 71.1 for both. 111 of the first 3,000 words change.
+- **Slang:** right about 81 of 100 words, not 82. That can be luck.
+- **Is the gain luck?** 243 mixes were tried. To check that, a mix was chosen with one half of judge 2's chats and graded with the other half and with judge 1, 300 times. It was better with both every time. But that test picked two close neighbours of this mix, with 0.3 votes for all TV shows and 0.7 for the road shows. This mix was taken because it does better per Anki card with judge 2, and its votes are more even.
+
+**What didn't help:** the 29 studio shows as a group, the 17 reality shows as a group, the 9 small YouTube channels as a group, and love dramas as a group.
+
+**The dramas again, in the new mix:**
+
+| Dramas | Place, judge 1 and 2 | Talk known, judge 1 and 2 |
+|---|---|---|
+| **Since 2010, 1.25 votes** | **2.6% and 2.4% better** | **+0.07, +0.08** |
+| All years | 3.1% and 2.7% better | +0.07, +0.09 |
+| Since 2015 | 0.9% and 0.7% better | +0.07, +0.07 |
+| Only 0.5 votes | 1.3% and 0.3% better | +0.02, −0.05 |
+| No dramas | 1.5% and 3.8% worse | −0.18, −0.33 |
+
+All of these are against the third version. All years and since 2010 are close to a tie, so 2010 stays, because it fits the pitch dictionaries.
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
