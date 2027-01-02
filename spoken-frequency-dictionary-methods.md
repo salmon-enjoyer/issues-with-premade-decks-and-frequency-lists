@@ -47,6 +47,7 @@ On this page:
 - [20. The third version: action words a little further back](#20-the-third-version-action-words-a-little-further-back)
 - [21. What was tried after that](#21-what-was-tried-after-that)
 - [22. A sharper test](#22-a-sharper-test)
+- [23. A night of more ideas](#23-a-night-of-more-ideas)
 
 ## 1. The goal and the rules
 
@@ -683,7 +684,7 @@ From no vote to ¾, the loss is more than luck. So part 9's "from half a vote on
 | 火曜は全力!華大さんと千鳥くん | 36 | Netflix |
 | トークサバイバー！ | 32 | Netflix. Free stories inside an acted frame |
 
-**More YouTube.** 53 everyday channels with subtitles by people were found. They aren't tested in the list yet.
+**More YouTube.** 53 everyday channels with subtitles by people were found. After a second check, 49 are left (part 23). They aren't tested in the list yet.
 
 **A second check.** Another AI agent, which wasn't told what the results should be, wrote its own score and got 71.08. It made exactly the same file again and found no mistake that changes a result. Its warnings:
 
@@ -745,5 +746,28 @@ More TV shows don't help anymore. More YouTube channels do. So ボクらの時�
 **The recipe, searched again.** With the sharper score, each judge chose votes, limits, and corrections for 12 kinds of word. A formula with 11 dials was tried too. Each was learned from one judge and graded by the other. Without pushing long phrases forward, the talk known rises by 0.08 at most, and other scores fall. Long phrases further forward give a bit more, but they take up cards (part 20).
 
 **What this means.** This is the best mix of these sources. Only more YouTube channels with subtitles by people can still help, and not by much.
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+## 23. A night of more ideas
+
+1 January 2027, night. The sharper test from part 22 graded everything. **The list didn't change.** "Place" says how far down the list the talk is. "Talk known" is in words of 100.
+
+| Idea | Place, judge 1 and 2 | Talk known, judge 1 and 2 | Result |
+|---|---|---|---|
+| 17 reality shows get their own vote | 0.1% and 0.1% worse | −0.11, −0.07 | No gain |
+| 74 titles without a script in one list, dramas half a vote | 1.2% and 0.7% better | −0.06, −0.05 | No clear gain |
+| No dramas, all 74 titles in one list | 0.7% and 2.2% worse | −0.27, −0.35 | Worse |
+| YouTube as two half votes: 7 group channels, 6 solo channels | 0.8% and 0.5% better | +0.01, +0.01 | Too small |
+| Long phrases further back or forward, for Anki cards | not used | tiny, the judges disagree | No gain |
+
+- **The 74 titles** are the 59 TV shows, the other 2 reality shows, and the 13 YouTube channels. Jiten then counts in how many of the 74 a word comes up. 288 mixes with this list were tried. None was better in both scores with both judges.
+- **YouTube as two votes** is the only idea that wasn't worse in the sharper test. But it changes only 42 of the first 3,000 words, and with about 3,000 cards you know 0.03 to 0.07 words of 100 more. After this many tries, a gain that small can be luck.
+- **Only talk without a script.** With about 3,000 cards, you know 94.1 and 88.0 words of 100, not 94.3 and 88.4. So it costs 0.2 to 0.4 words. TV words like 番組, ロケ, and VTR come further forward. Words like 警察, 迷惑, and もしもし go back.
+- **Words that come too late.** 320 of the 3,000 words that judge 2 says most come much too late. Together they are 3% of the talk. Most are single letters (they stand for names in the recordings) or words from a university, like 修論 and 学会. That's who was recorded, not a mistake in the list.
+
+**The YouTube channels got a second check.** 27 of the 53 new channels had only one tested video. Four of them failed now: three had a copy of the automatic subtitles in another video, and one has text that looks like it came from another speech program. Two have no second video to test. So **49 channels are left, 47 of them with two videos tested.** This shows that one video isn't enough.
+
+**What this means.** The sources that are here are used up. New YouTube channels are the only thing left to try.
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
