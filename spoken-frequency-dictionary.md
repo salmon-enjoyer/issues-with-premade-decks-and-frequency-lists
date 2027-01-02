@@ -14,7 +14,9 @@ The words that Japanese people say most when they just talk,<br>and how I mixed,
 
 **Who it's for:** learners who want to know which words come first in everyday talk, and anyone who wants to check or copy the method.
 
-**Status:** the list is ready. This is its second version. The first one had YouTube's automatic subtitles in it.
+**Status:** the list is ready, and this is its third version. The first one had YouTube's automatic subtitles in it. The second one had action words a little too far in front.
+
+**Download:** [口語.zip](口語.zip), a file for Yomitan. Delete an older 口語 in Yomitan before you import it.
 
 **Last updated:** January 1st, 2027
 
@@ -27,7 +29,7 @@ The words that Japanese people say most when they just talk,<br>and how I mixed,
 
 - The recipe is simple. Hand-picked YouTube channels, TV shows without a script, and everyday dramas get one vote each.
 - I had every channel and show checked one by one. Channels for learners, lectures, and channels with automatic subtitles are out. TUBELEX is out too, because about half of its subtitles are automatic.
-- It is closer to real talk than 日常, with 70.7 points against 68.0. I tried all 8,184 possible mixes, and no other one that follows my rules is clearly better.
+- It is closer to real talk than 日常, with 71.1 points against 68.0. I tried all 8,184 possible mixes, and no other one that follows my rules is clearly better.
 - For a deck, about 3,000 cards are enough. With them, you know 89 to 94 of 100 words that people say. After that, mining is better.
 
 On this page:
@@ -50,6 +52,8 @@ On this page:
 
 A word's place is the average of its places in the three lists. No list may put a word more than 4 times higher or lower than the nearest other list, so one show can't push up its own words.
 
+**New in the third version:** action words stand a little further back. These are verbs such as 勝つ and nouns with する such as 完成 and 登場. Their place is multiplied by 1.22, because videos, shows, and dramas use them more than people at home do.
+
 ## How good is it?
 
 Two collections of real conversation are the judges. In both, people were recorded while they chatted, without a script.
@@ -59,44 +63,45 @@ Two collections of real conversation are the judges. In both, people were record
 | 日常 | 68.0 | 70.0 | 66.1 | Yes, about a fifth |
 | Jiten's free YouTube list | 70.6 | 71.9 | 69.3 | Yes |
 | The first version of this list | 71.7 | 73.5 | 69.9 | Yes |
-| **The new list** | **70.7** | **72.2** | **69.2** | **No** |
+| The second version | 70.7 | 72.2 | 69.2 | No |
+| **The third version** | **71.1** | **72.7** | **69.5** | **No** |
 | The two judges with each other | 73.6 | | | |
 
 How to read it: take the 1,000 words that people say most. The test counts how many of every 100 are also among the first 1,000 of the list. It does the same with 3,000 and 5,000 words, and the score is the average. The [methods](spoken-frequency-dictionary-methods.md#3-how-a-list-gets-its-score) explain the test.
 
-- It beats 日常 by 2.7 points. That is more than luck, with both judges.
-- It ties with Jiten's free YouTube list. But that list has 19 channels for learners and automatic subtitles in it.
-- It scores 1 point less than its own first version, because the automatic subtitles are out and the list has less text now. For learning, it makes no difference: with 3,000 cards, you know 94.4 of 100 words instead of 94.6.
-- Slang is mostly in the right place too. JMdict marks some words as colloquial, slang, or abbreviations, and 218 of them come up in the recordings. This list has 81 of 100 about where people have them, and 日常 has 75.
+- It beats 日常 by 3.1 points. That is more than luck, with both judges.
+- It ties with Jiten's free YouTube list. But that list has 19 channels for learners and automatic subtitles in it. In another test, with talk about errands, Jiten's list is 0.3 to 1.0 points better.
+- It scores 0.6 points less than its own first version, because the automatic subtitles are out and the list has less text now. For learning, it makes no difference: with 3,000 cards, you know 94.4 of 100 words instead of 94.6.
+- Slang is mostly in the right place too. JMdict marks some words as colloquial, slang, or abbreviations, and 218 of them come up in the recordings. This list has 82 of 100 about where people have them, and 日常 has 75.
 
 The places of some words in each list:
 
 | Word | 日常 | Jiten (YouTube) | The new list |
 |---|---:|---:|---:|
-| 相席 | 264 | 24,888 | 12,601 |
-| ミニマリスト | 789 | 11,908 | 30,974 |
-| 文法 | 39,306 | 4,253 | 17,612 |
-| 高評価 | 1,485 | 3,465 | 8,967 |
-| 刑事 | 11,490 | 12,088 | 5,690 |
-| うん | 43 | 128 | 65 |
-| めっちゃ | 97 | 369 | 168 |
-| ヤバい | 177 | 1,913 | 258 |
-| ほんま | 187 | 3,104 | 1,309 |
-| スマホ | 1,105 | 774 | 1,608 |
-| お酒 | 959 | 1,330 | 1,183 |
-| ママ | 1,336 | 20,263 | 1,577 |
-| 入院 | 6,881 | 6,606 | 3,847 |
-| 給料 | 6,491 | 2,386 | 3,453 |
-| 冷蔵庫 | 2,161 | 1,613 | 2,418 |
-| 自撮り | 9,189 | 7,103 | 6,437 |
-| わよ | 4,901 | 4,516 | 2,422 |
-| 犯人 | 5,764 | 5,686 | 3,001 |
+| 相席 | 264 | 24,888 | 12,126 |
+| ミニマリスト | 789 | 11,908 | 30,108 |
+| 文法 | 39,306 | 4,253 | 17,017 |
+| 高評価 | 1,485 | 3,465 | 8,637 |
+| 刑事 | 11,490 | 12,088 | 5,452 |
+| うん | 43 | 128 | 63 |
+| めっちゃ | 97 | 369 | 162 |
+| ヤバい | 177 | 1,913 | 248 |
+| ほんま | 187 | 3,104 | 1,243 |
+| スマホ | 1,105 | 774 | 1,524 |
+| お酒 | 959 | 1,330 | 1,122 |
+| ママ | 1,336 | 20,263 | 1,493 |
+| 入院 | 6,881 | 6,606 | 4,448 |
+| 給料 | 6,491 | 2,386 | 3,281 |
+| 冷蔵庫 | 2,161 | 1,613 | 2,302 |
+| 自撮り | 9,189 | 7,103 | 6,163 |
+| わよ | 4,901 | 4,516 | 2,308 |
+| 犯人 | 5,764 | 5,686 | 2,833 |
 
 - 相席 is the word of one show, and 文法 comes from lessons. Both are far back now.
 - ママ is wrong in Jiten's new data, so I gave it the number of パパ. People say both words about equally often.
 - わよ and 犯人 are script words that came in with the dramas, but they come after the first 2,000.
 
-**Dialect:** many TV comedians speak Kansai-ben, so I had 350 words checked that JMdict marks only as dialect. 31 of them are among the first 10,000 places. In 日常, it's 33. ほんま is at 1,309, and in recorded everyday talk it's at 913. I also tested the first version without the eight shows of Kansai comedians. It was no better, so they stay in.
+**Dialect:** many TV comedians speak Kansai-ben, so I had 350 words checked that JMdict marks only as dialect. 32 of them are among the first 10,000 places. In 日常, it's 33. ほんま is at 1,243, and in recorded everyday talk it's at 913. I also tested the first version without the eight shows of Kansai comedians. It was no better, so they stay in.
 
 ## What went in, and what stayed out
 
@@ -119,8 +124,8 @@ Every show and channel was checked by hand. All names are in the [methods](spoke
 
 | Cut | Where | Why |
 |---|---|---|
-| Year of the dramas | From 2010 | The accents in my pitch dictionaries describe about 2008 to 2021, and NINJAL's newer recordings are from 2016 to 2020. All years, since 2010, and since 2015 are a tie with 70.6 points each. So the year hardly matters, but the script does |
-| Votes of the dramas | 1 of 3 | Everything from half a vote to two votes scores the same. So each part gets one vote |
+| Year of the dramas | From 2010 | The accents in my pitch dictionaries describe about 2008 to 2021, and NINJAL's newer recordings are from 2016 to 2020. All years, since 2010, and since 2015 are a tie. So the year hardly matters, but the script does |
+| Votes of the dramas | 1 of 3 | With half a vote, the score falls to 70.7. With one and a half, it stays the same. So each part gets one vote |
 | One list against the others | 4 times | It protects single words. The score doesn't need it |
 | The deck | 3,000 cards | See the next part |
 
@@ -133,12 +138,12 @@ Every show and channel was checked by hand. All names are in the [methods](spoke
 | Cards | They reach place | Of 100 words you hear, you know | Of 100 sentences, at most one word is new |
 |---:|---:|---:|---:|
 | 1,000 | 1,200 | 83 to 90 | 65 |
-| 2,000 | 2,300 | 87 to 93 | 73 |
-| **3,000** | 3,500 | 89 to 94 | 77 |
+| 2,000 | 2,400 | 86 to 93 | 73 |
+| **3,000** | 3,600 | 89 to 94 | 77 |
 | 4,000 | 4,700 | 90 to 95 | 80 |
 | 5,000 | 5,900 | 91 to 96 | 82 |
 | 8,000 | 9,500 | 93 to 97 | 87 |
-| 10,000 | 11,800 | 94 to 97 | 89 |
+| 10,000 | 11,900 | 94 to 97 | 89 |
 
 One card is one word with all its spellings. Particles, endings, names, numbers, and sounds like うん get no card. The smaller number comes from a strict count, the bigger one from a generous count.
 
@@ -146,7 +151,7 @@ One card is one word with all its spellings. Particles, endings, names, numbers,
 
 - The first 1,000 cards bring you to 83 to 90 of 100 words. The second 1,000 add about 3 more, the third about 2, the fourth about 1.
 - 3,000 cards are enough to talk. In these recordings, one person uses only about 700 different words in 3,000 words of talk, and about 1,560 in 10,000.
-- 3,000 cards reach place 3,500 of the list.
+- 3,000 cards reach about place 3,600 of the list.
 
 | New cards a day | Time for 3,000 cards | Reviews a day |
 |---:|---|---|
@@ -187,7 +192,7 @@ I made the rules and the decisions: only talk, no learner channels, no lectures,
 
 ## Credits
 
-- [Jiten](https://jiten.moe) made the YouTube, TV, and drama lists (CC BY-SA 4.0).
+- [Jiten](https://jiten.moe) made the YouTube, TV, and drama lists ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). So 口語.zip has the same licence.
 - [TUBELEX](https://github.com/naist-nlp/tubelex) is by Adam Nohejl and others, 日常 is by Mara, and YouTube V3 comes from The Moe Way. All three were only tested.
 - The marks for dialect and slang come from [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html), by the Electronic Dictionary Research and Development Group.
 - The real conversations belong to [NINJAL](https://www2.ninjal.ac.jp/conversation/cejc.html). They were only the judge, and nothing from them is in the list.

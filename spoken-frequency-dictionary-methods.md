@@ -14,7 +14,7 @@ Every source, every test, every show, and every channel<br>behind the spoken fre
 
 **Who it's for:** anyone who wants to check the numbers, copy the method, or build the list again.
 
-**Status:** complete for the second version of the list, January 1st, 2027.
+**Status:** complete for the third version of the list, January 1st, 2027. Parts 4 to 12 were tested with the recipe before action words moved back, so this list has 70.6 or 70.7 there. Part 13 has the numbers of the finished file, and parts 20 and 21 say what came last.
 
 **Last updated:** January 1st, 2027
 
@@ -44,6 +44,8 @@ On this page:
 - [17. What nobody can test](#17-what-nobody-can-test)
 - [18. Doing it again](#18-doing-it-again)
 - [19. Credits and licences](#19-credits-and-licences)
+- [20. The third version: action words a little further back](#20-the-third-version-action-words-a-little-further-back)
+- [21. What was tried after that](#21-what-was-tried-after-that)
 
 ## 1. The goal and the rules
 
@@ -331,7 +333,8 @@ Three other checks were made:
 | 日常 | 75 | 220 | 11,000 |
 | Jiten's free YouTube list | 78 | 161 | 14,400 |
 | The first version of this list | 83 | 202 | 17,100 |
-| **This list** | **81** | **222** | **19,800** |
+| **This list, second version** | **81** | **222** | **19,800** |
+| **This list, third version** | **82** | | |
 
 **The first check is the one that counts.** In it, this list beats 日常 by more than luck. With the other two, it's a tie.
 
@@ -353,7 +356,7 @@ The last two columns are only hints. All 8,184 mixes were tested with them too. 
 | 1½ | 43% | 70.7 |
 | 2 | 50% | 70.5 |
 
-From half a vote on, it's a tie. With one vote each, two of three votes go to talk without a script.
+From half a vote on, it's a tie for the second version. For the third version, less than one vote is worse (part 21). With one vote each, two of three votes go to talk without a script.
 
 1,647 other ways to share the votes were tried too, with TUBELEX, 日常, and V3. The best one scores 71.9, and the middle one 71.0. Without automatic subtitles, the best one scores 70.7.
 
@@ -398,25 +401,25 @@ Many comedians on TV speak Kansai-ben, and ヒカル on YouTube does too. So the
 
 | Words that are only dialect | In the first 1,000 | 3,000 | 5,000 | 10,000 |
 |---|---:|---:|---:|---:|
-| **This list** | **1** | **7** | **13** | **31** |
+| **This list** | **1** | **7** | **14** | **32** |
 | 日常 | 4 | 11 | 21 | 33 |
 | TV, 59 shows | 1 | 11 | 20 | 33 |
 | YouTube, 13 channels | 1 | 4 | 9 | 20 |
 | Dramas since 2010 | 0 | 5 | 11 | 35 |
 
-All 31 are from Kansai. No word from Hokkaido, Tohoku, Kyushu, or Okinawa is among the first 10,000.
+All 32 are from Kansai. No word from Hokkaido, Tohoku, Kyushu, or Okinawa is among the first 10,000.
 
 **Most of them are not too high.** Their places are about the same as in recorded talk:
 
 | Word | NINJAL's conversations | Nagoya chats | This list | 日常 |
 |---|---:|---:|---:|---:|
-| めっちゃ | 239 | 1,201 | 168 | 97 |
-| ほんま | 913 | 1,101 | 1,309 | 187 |
-| しんどい | 2,209 | 1,614 | 1,431 | 1,295 |
-| アホ | 1,890 | 981 | 2,628 | 2,092 |
-| あかん | | 2,385 | 2,809 | 763 |
-| ほんで | | 367 | 3,357 | 1,255 |
-| おもろい | | 6,281 | 2,143 | 541 |
+| めっちゃ | 239 | 1,201 | 162 | 97 |
+| ほんま | 913 | 1,101 | 1,243 | 187 |
+| しんどい | 2,209 | 1,614 | 1,361 | 1,295 |
+| アホ | 1,890 | 981 | 2,494 | 2,092 |
+| あかん | | 2,385 | 2,658 | 763 |
+| ほんで | | 367 | 3,190 | 1,255 |
+| おもろい | | 6,281 | 2,041 | 541 |
 
 An empty cell means that NINJAL counts the word under its standard form, for example おもろい under 面白い. Nagoya is close to Kansai, so its chats rank あかん and ほんで a little too high. Only おもろい is clearly too high.
 
@@ -426,7 +429,7 @@ An empty cell means that NINJAL counts the word under its standard form, for exa
 
 Jiten's program counts three common words as another word:
 
-- **ママ** is far too low in Jiten's new lists (5,586 in the dramas, 15,142 on YouTube), because Jiten now seems to count it as まま. So it gets the number of **パパ**, 1,577. People say the two words about equally often: NINJAL's conversations have them at 155 and 174, and the Nagoya chats at 838 and 849.
+- **ママ** is far too low in Jiten's new lists (5,586 in the dramas, 15,142 on YouTube), because Jiten now seems to count it as まま. So it gets the number of **パパ**, 1,493. People say the two words about equally often: NINJAL's conversations have them at 155 and 174, and the Nagoya chats at 838 and 849.
 - **ぶっちゃけ** gets the number of ぶっちゃける.
 - **でしょ** gets the number of でしょう.
 
@@ -439,16 +442,17 @@ A search for more words like these found nothing else among the common words.
 | 日常 | 72.0 / 69.8 / 68.1 | 67.2 / 66.1 / 64.9 | 68.0 |
 | Jiten's free YouTube list | 72.2 / 72.7 / 70.7 | 70.1 / 70.0 / 67.8 | 70.6 |
 | The first version of this list | 74.3 / 74.3 / 72.0 | 70.4 / 70.3 / 69.0 | 71.7 |
-| **This list** | **72.7 / 72.9 / 70.9** | **69.2 / 70.1 / 68.2** | **70.7** |
+| The second version | 72.7 / 72.9 / 70.9 | 69.2 / 70.1 / 68.2 | 70.7 |
+| **This list, third version** | **73.5 / 73.4 / 71.1** | **69.7 / 70.2 / 68.6** | **71.1** |
 | The two judges with each other | 79 / 73 / 68 | 79 / 73 / 68 | 73.6 |
 
-How to read it: take the 1,000 words that judge 1's people say most. 72.7 of every 100 are also among the first 1,000 of this list.
+How to read it: take the 1,000 words that judge 1's people say most. 73.5 of every 100 are also among the first 1,000 of this list.
 
-- It beats 日常 by 2.7 points. That is more than luck, with both judges. It also beats 日常 in all nine numbers of the older score.
-- It ties with Jiten's free YouTube list. But that list has automatic subtitles and 19 channels for learners in it. Of 100 typical words of talk, it has 50 among its first 1,000, and this list has 55.
-- It scores 1 point less than its own first version, and that is more than luck. The reason is that TUBELEX and seven channels with automatic subtitles are out. For learning, it makes no difference: with 3,000 cards, you know 94.4 of 100 words with this list and 94.6 with the first version (part 14).
+- It beats 日常 by 3.1 points. That is more than luck, with both judges. It also beats 日常 in all nine numbers of the older score.
+- It ties with Jiten's free YouTube list. But that list has automatic subtitles and 19 channels for learners in it. Of 100 typical words of talk, it has 50 among its first 1,000, and this list has 58.
+- It scores 0.6 points less than its own first version, and that is more than luck. The reason is that TUBELEX and seven channels with automatic subtitles are out. For learning, it makes no difference: with 3,000 cards, you know 94.4 of 100 words with this list and 94.6 with the first version (part 14).
 
-**What is still wrong at the front.** 791 words are among the first 1,000 of both judges. 141 of them come later in this list, for example 土日, 教室, 妹, and 夏休み. And 35 words among the first 1,000 of this list come after 2,500 with both judges, for example 成功, 運命, and 本日. On YouTube, on TV, and in dramas, people talk about other things than at home.
+**What is still wrong at the front.** 791 words are among the first 1,000 of both judges. 136 of them come later in this list, for example 土日, 教室, 妹, and 夏休み. And 33 words among the first 1,000 of this list come after 2,500 with both judges, for example 成功, 運命, and 本日. On YouTube, on TV, and in dramas, people talk about other things than at home.
 
 ## 14. How many words do you need, and how many cards?
 
@@ -469,12 +473,12 @@ One card is one word with all its spellings. Particles, endings, names, numbers,
 | Cards | They reach place | Of 100 words you hear, you know | Of 100 sentences, at most one word is new |
 |---:|---:|---:|---:|
 | 1,000 | 1,200 | 83 to 90 | 65 |
-| 2,000 | 2,300 | 87 to 93 | 73 |
-| **3,000** | 3,500 | 89 to 94 | 77 |
+| 2,000 | 2,400 | 86 to 93 | 73 |
+| **3,000** | 3,600 | 89 to 94 | 77 |
 | 4,000 | 4,700 | 90 to 95 | 80 |
 | 5,000 | 5,900 | 91 to 96 | 82 |
 | 8,000 | 9,500 | 93 to 97 | 87 |
-| 10,000 | 11,800 | 94 to 97 | 89 |
+| 10,000 | 11,900 | 94 to 97 | 89 |
 
 - **Generous count:** NINJAL's conversations, in short pieces. A long word counts as known if you know its pieces.
 - **Strict count:** the Nagoya chats, as whole words. Nagoya dialect and words that aren't in the list count as unknown.
@@ -572,5 +576,118 @@ All files are on my computer, in the folder `Spoken dictionary`.
 - 日常 is by Mara. YouTube V3 comes from The Moe Way. Both were only tested.
 - The marks for dialect and slang come from JMdict, by the Electronic Dictionary Research and Development Group.
 - The judges belong to [NINJAL](https://www2.ninjal.ac.jp/conversation/cejc.html). Nothing from them is in the list.
+
+## 20. The third version: action words a little further back
+
+The sources are the same. Only the recipe changed.
+
+**What changed.** Verbs and する-nouns of one piece (勝つ, 完成, 登場) move back: their place is multiplied by 1.22. So 1,000 becomes 1,220, and the other words move up. Videos, shows, and dramas use these words more than people at home do.
+
+| List | Judge 1 | Judge 2 | **Score** | Whole words | Slang, of 100 |
+|---|---:|---:|---:|---:|---:|
+| 日常 | 70.0 | 66.1 | 68.0 | 56.0 | 75 |
+| Jiten's free YouTube list | 71.9 | 69.3 | 70.6 | 57.9 | 78 |
+| Second version | 72.2 | 69.2 | 70.7 | 59.0 | 81 |
+| **Third version** | **72.7** | **69.5** | **71.1** | **59.4** | **82** |
+
+"Whole words" is the strict test, where お酒 counts as one word.
+
+**Is it luck?** In 95 of 100 random samples, the gain is between 0.3 and 0.6 with judge 1, between 0.1 and 0.5 with judge 2, and between 0.2 and 0.5 with whole words. The number was also chosen with one judge and graded with the other. Both judges choose 1.22. Smaller and bigger numbers, from 1.1 to 1.35, win too.
+
+**Still a tie:** the lead over Jiten's free YouTube list is 0.2 points with judge 2, between −0.2 and +0.7.
+
+**For cards nothing changes.** 3,000 cards still cover 94.4 of 100 words.
+
+**What didn't work:**
+
+- **Longer words further forward** (この間, というか). The score rises to 71.3. But such phrases take up cards, and 3,000 cards then cover 94.2 of 100 words, not 94.4. So it's out.
+- **Real counts.** Jiten ranks a word by how many titles use it. That could hurt. But with TUBELEX, which has all numbers, it's the other way round: channels 66.0, videos 65.1, counts 64.0.
+- **Pushing down what is common in all dramas,** other votes, other averages, more lists: ties or worse.
+- **A correction for 11 other kinds of word,** such as loanwords, adjectives, or adverbs: no gain that holds in all tests.
+
+About 200 versions were tried in this round. With so many, one can look good by luck. That's why only a change that wins in all three tests was kept.
+
+**What this means.** The recipe is close to its end. 136 of the 791 words that both judges have in their first 1,000 still come too late (スキー, 土日, 教室), and most of them are late in all three lists. No recipe can fix that. More channels can.
+
+## 21. What was tried after that
+
+**Nothing here changed the list.** It's still the third version with 71.1.
+
+**A new test: errands.** NINJAL also recorded people who arrange or discuss something. That talk never chose the recipe. But it comes from the same collection as judge 1, so it's only half new.
+
+| List | Errands |
+|---|---:|
+| The first version | 66.0 |
+| Jiten's free YouTube list | 65.9 |
+| **This list** | **65.2** |
+| The second version | 65.2 |
+| 日常 | 62.0 |
+
+- This list beats 日常 by 2.5 to 3.1 points, which is more than luck.
+- **It's behind Jiten's free YouTube list** by 0.3 to 1.0 points.
+- The gain of the third version doesn't show here.
+
+**Every weak point, with a number**
+
+| Weak point | Answer |
+|---|---|
+| 1. The same judges choose and grade | Partly fixed with errands. Also, half of the Nagoya chats chose the number for action words and the other half graded it: +0.33 (0.06 to 0.59) |
+| 2. The judges are old | Can't be fixed without a new judge. The list beats 日常 in all 13 of NINJAL's groups: home, work, school, shops, men, women, and ages |
+| 3. The order inside doesn't count | Measured now. For the first 1,000 words, the middle error is 1.55 times the place with judge 1 and 1.62 with judge 2. 日常 has 1.55 and 1.68, the two judges with each other 1.28. Near place 5,000, a word was said only 5 to 7 times, so nothing deeper can be tested well |
+| 4. Words are cut wrong | True but small. Of 136 words that come too late, only about one is late just because of the cutting (十分) |
+| 5. JMdict's labels are only a hint | True. Moving words by their labels gives +0.15 at most, which is luck |
+| 6. Few videos were checked | Still true |
+| 7. Few everyday channels | Still true. Jiten has 69 channels now. The new one explains space science, so it's out |
+| 8. QuizKnock and ゆる言語学ラジオ | The same with and without them (part 4) |
+| 9. Dramas have a script | True, but without them the list is worse: −0.8 and −1.4 |
+| 10. Narrators, and shows that count twice | Still true |
+| 11. Nobody saw the subtitle files | Still true. Their names on Jimaku name a source for nearly all |
+| 12. The front | 82 of the 136 late words are late in all three lists, 53 in one or two. So it's the sources. On average they stand at twice their place |
+| 13. Untested numbers | Tested now: limits from 1.5 to 100, and the penalty for a missing word. All ties. The code for TUBELEX does nothing today. It stays for the tests |
+| 14. Two rows for one spelling | Not a mistake. One row is for the word written in kana, the other for the spelling with kanji |
+| 15. One number for all readings | Small. Of the first 1,842 spellings, 316 have more than one reading, and 152 of them share one number. Most are only sound variants (ほんとう, ほんと). Real cases are rare, such as 明日 (あした, あす) and 今日 (きょう, こんにち) |
+
+**Everyday films: out.**
+
+| What shares the vote of the dramas | Judge 1 | Judge 2 | Errands |
+|---|---:|---:|---:|
+| 1,004 everyday films since 2010 | +0.1 | +0.3 | −0.1 |
+| 515 crime, action, and horror films | −0.7 | −0.4 | −0.5 |
+| Only dramas since 2015 | 0.0 | 0.0 | |
+
+The films have a script, the gain is tiny, and the list got better in only 9 of 14 groups of speakers. No anime was ever in the list.
+
+**Less say for the dramas: worse**
+
+| Votes of the dramas | Share | Judge 1 | Judge 2 | Score |
+|---:|---:|---:|---:|---:|
+| none | 0% | −0.8 | −1.4 | 70.0 |
+| ¼ | 11% | −0.4 | −0.9 | 70.4 |
+| ½ | 20% | −0.3 | −0.5 | 70.7 |
+| ¾ | 27% | −0.2 | −0.2 | 70.9 |
+| **1** | **33%** | **0** | **0** | **71.1** |
+| 1½ | 43% | −0.2 | +0.2 | 71.1 |
+
+From no vote to ¾, the loss is more than luck. So part 9's "from half a vote on, it's a tie" is only true for the second version. Maybe it isn't the script that helps, but the number of titles: 1,579 dramas against 59 shows and 13 channels. Nobody can tell yet. **More titles without a script are the way to find out.**
+
+**New ways to combine Jiten's lists: no gain.** 33 ways were tried. In some, the dramas may only push a word up or down, or get more say deeper in the list. In others, the two lists that agree count more, the middle list counts, or the best or worst place counts extra. None was better with both judges. A small one came later: adding 300 to every place gives +0.07 and +0.09. That's too little for a new version.
+
+**Two talk shows were missed.** Both are on Jiten: ボクらの時代 (three people chat, 98,000 words) and 沸騰ワード10 (72,000 words). They aren't in the list yet. Going from 47 to 59 shows didn't change the score, so they probably won't change much.
+
+**On Jimaku but not on Jiten:**
+
+| Show | Files | Source in the file names |
+|---|---:|---|
+| 探偵!ナイトスクープ | 113 | Netflix 59, TV 54. A lot of Kansai dialect |
+| 火曜は全力!華大さんと千鳥くん | 36 | Netflix |
+| トークサバイバー！ | 32 | Netflix. Free stories inside an acted frame |
+
+**More YouTube.** 53 everyday channels with subtitles by people were found. They aren't tested in the list yet.
+
+**A second check.** Another AI agent, which wasn't told what the results should be, wrote its own score and got 71.08. It made exactly the same file again and found no mistake that changes a result. Its warnings:
+
+- There are only two independent recordings. The 14 groups are mostly slices of one of them.
+- NINJAL gives only totals, so the ranges for judge 1 are probably too narrow.
+- The score leaves out うん and へえ. That helps the dramas a little, but with them, less say for the dramas is still worse.
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>

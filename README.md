@@ -18,7 +18,7 @@ I wanted a premade Anki deck for everyday spoken Japanese.<br>These pages show h
 > Made with Claude (AI), which also wrote these pages. See [How AI was used](#how-ai-was-used).
 
 > [!TIP]
-> **New on January 1st, 2027:** I built a new list for spoken Japanese and tested it with recorded everyday conversations. It's closer to real talk than 日常, and channels with automatic subtitles are out. With about 3,000 cards from it, you know 89 to 94 of 100 words that people say. The [new page](spoken-frequency-dictionary.md) has the numbers. Everything below is about the older list and its deck.
+> **New on January 1st, 2027:** I built a new list for spoken Japanese and tested it with recorded everyday conversations. It's closer to real talk than 日常, and channels with automatic subtitles are out. Its third version is ready, and you can [download it](口語.zip) for Yomitan. With about 3,000 cards from it, you know 89 to 94 of 100 words that people say. The [new page](spoken-frequency-dictionary.md) has the numbers. Everything below is about the older list and its deck.
 
 ## What's here
 

@@ -4,7 +4,7 @@
 
 # 📰 Spoken List Update
 
-The second version of the spoken list, without automatic subtitles.<br>The whole result on one page, with every channel and show.
+The third version of the spoken list, without automatic subtitles.<br>The whole result on one page, with every channel and show.
 
 🗃️ **[Front page](README.md)** · 🗣️ **[Spoken frequency dictionary](spoken-frequency-dictionary.md)** · 🧪 **[Methods](spoken-frequency-dictionary-methods.md)**
 
@@ -12,7 +12,7 @@ The second version of the spoken list, without automatic subtitles.<br>The whole
 
 ---
 
-**Status:** the list is called 口語 and is ready as a file for Yomitan.
+**Status:** the list is called 口語 and is ready as a file for Yomitan: [口語.zip](口語.zip).
 
 **Last updated:** January 1st, 2027
 
@@ -25,7 +25,7 @@ The second version of the spoken list, without automatic subtitles.<br>The whole
 
 - The list has three parts with one vote each: YouTube, TV, and dramas.
 - YouTube's automatic subtitles, channels for learners, and lectures are out.
-- It is closer to real talk than 日常, with 70.7 points against 68.0.
+- It is closer to real talk than 日常, with 71.1 points against 68.0.
 - 3,000 Anki cards are enough. After that, mine.
 
 | Part | Votes | What's in it | Script |
@@ -51,13 +51,21 @@ On this page:
 
 ## What is new in this version
 
+**Third version:**
+
+- **Action words stand a little further back,** such as 勝つ, 完成, and 登場. Videos, shows, and dramas use them more than people at home do. The score went from 70.7 to 71.1, and that is more than luck.
+- **The shows and channels are the same.** With 3,000 cards, you know the same 94.4 of 100 words.
+- **What didn't help:** films, less say for the dramas, and 33 other ways to combine the lists. The [methods](spoken-frequency-dictionary-methods.md#21-what-was-tried-after-that) have the numbers.
+
+**Second version:**
+
 - **Automatic subtitles are out.** Some YouTube channels upload a copy of YouTube's automatic subtitles, so they look like subtitles by people. Seven channels of the first version did that, and they had 42% of its YouTube words.
 - **TUBELEX is out** for the same reason.
 - **Two channels are new:** QuizKnock and ゆる言語学ラジオ.
 - **12 TV shows are new,** for example しゃべくり007 and ブラタモリ.
 - **The test is fairer.** It now cuts long words first, because the recordings are counted in short pieces.
 
-The new version scores 1 point less than the first one, because it has less text. With 3,000 cards, you don't notice that: you know 94.4 of 100 words instead of 94.6.
+The second version scores 1 point less than the first one, and the third one 0.6 points less, because it has less text. With 3,000 cards, you don't notice that: you know 94.4 of 100 words instead of 94.6.
 
 ## How good it is
 
@@ -68,7 +76,8 @@ NINJAL recorded people while they chatted. The score shows how many of 100 words
 | 日常 | 68.0 | Yes, about a fifth |
 | Jiten (YouTube) | 70.6 | Yes |
 | The first version | 71.7 | Yes |
-| **The new list** | **70.7** | **No** |
+| The second version | 70.7 | No |
+| **The third version** | **71.1** | **No** |
 
 Two such recordings agree with each other on 73.6 of 100 words. So the list is nearly as close to them as they are to each other.
 
@@ -80,11 +89,11 @@ I tried all 8,184 mixes of thirteen lists, and 1,647 ways to share the votes.
 |---|---:|---|
 | The best of all: 日常, all of YouTube, dramas, TUBELEX | 72.2 | No, it has learner channels and automatic subtitles |
 | The best without learner channels: 日常, dramas, TUBELEX | 71.9 | No, it has automatic subtitles |
-| **The new list** | **70.6** | **Yes** |
+| **The parts of this list, one vote each** | **70.6** | **Yes** |
 | The middle of all mixes | 71.0 | |
 | The worst | 65.6 | |
 
-So my rules cost 1.6 points. Of the mixes that follow them, no other one is clearly better than this one. The finished file scores 70.7 instead of 70.6, because three words are fixed by hand.
+So my rules cost 1.6 points. Of the mixes that follow them, no other one is clearly better than this one. The finished file scores 71.1 instead of 70.6, because three words are fixed by hand and action words stand further back.
 
 To see what each part does, I left parts out:
 
@@ -95,7 +104,7 @@ To see what each part does, I left parts out:
 | TV | 70.3 | Only with one of the two judges |
 
 - I kept TV so that no single person or show counts too much.
-- The number of votes hardly matters. With half a vote or two votes for the dramas, the score stays the same.
+- With less than one vote for the dramas, the third version gets worse: 70.7 with half a vote, and 70.0 without them.
 
 ## Slang
 
@@ -106,7 +115,7 @@ JMdict marks words as colloquial, slang, net slang, and abbreviations. A mark do
 | 日常 | 75 |
 | Jiten (YouTube) | 78 |
 | The first version | 83 |
-| **The new list** | **81** |
+| **The third version** | **82** |
 
 Only the lead over 日常 is more than luck.
 
