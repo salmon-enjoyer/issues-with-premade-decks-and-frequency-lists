@@ -70,7 +70,7 @@ Two collections of real conversation are the judges. In both, people were record
 How to read it: take the 1,000 words that people say most. The test counts how many of every 100 are also among the first 1,000 of the list. It does the same with 3,000 and 5,000 words, and the score is the average. The [methods](spoken-frequency-dictionary-methods.md#3-how-a-list-gets-its-score) explain the test.
 
 - It beats 日常 by 3.1 points. That is more than luck, with both judges.
-- It ties with Jiten's free YouTube list. But that list has 19 channels for learners and automatic subtitles in it. In another test, with talk about errands, Jiten's list is 0.3 to 1.0 points better.
+- With this score, it ties with Jiten's free YouTube list. But that list has 19 channels for learners and automatic subtitles in it. A [sharper test](spoken-frequency-dictionary-methods.md#22-a-sharper-test) shows that this list is ahead, in 10 of 10 groups of chats.
 - It scores 0.6 points less than its own first version, because the automatic subtitles are out and the list has less text now. For learning, it makes no difference: with 3,000 cards, you know 94.4 of 100 words instead of 94.6.
 - Slang is mostly in the right place too. JMdict marks some words as colloquial, slang, or abbreviations, and 218 of them come up in the recordings. This list has 82 of 100 about where people have them, and 日常 has 75.
 

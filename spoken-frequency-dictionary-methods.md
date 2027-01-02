@@ -46,6 +46,7 @@ On this page:
 - [19. Credits and licences](#19-credits-and-licences)
 - [20. The third version: action words a little further back](#20-the-third-version-action-words-a-little-further-back)
 - [21. What was tried after that](#21-what-was-tried-after-that)
+- [22. A sharper test](#22-a-sharper-test)
 
 ## 1. The goal and the rules
 
@@ -594,7 +595,7 @@ The sources are the same. Only the recipe changed.
 
 **Is it luck?** In 95 of 100 random samples, the gain is between 0.3 and 0.6 with judge 1, between 0.1 and 0.5 with judge 2, and between 0.2 and 0.5 with whole words. The number was also chosen with one judge and graded with the other. Both judges choose 1.22. Smaller and bigger numbers, from 1.1 to 1.35, win too.
 
-**Still a tie:** the lead over Jiten's free YouTube list is 0.2 points with judge 2, between −0.2 and +0.7.
+**Still a tie with this score:** the lead over Jiten's free YouTube list is 0.2 points with judge 2, between −0.2 and +0.7. The sharper test in part 22 shows a clear lead.
 
 **For cards nothing changes.** 3,000 cards still cover 94.4 of 100 words.
 
@@ -689,5 +690,60 @@ From no vote to ¾, the loss is more than luck. So part 9's "from half a vote on
 - There are only two independent recordings. The 14 groups are mostly slices of one of them.
 - NINJAL gives only totals, so the ranges for judge 1 are probably too narrow.
 - The score leaves out うん and へえ. That helps the dramas a little, but with them, less say for the dramas is still worse.
+
+## 22. A sharper test
+
+**The list didn't change, but now it's clear how good it is.**
+
+**Why a new test.** The old score asks if a word is among the first 1,000, 3,000, or 5,000. So a near miss counts like a big one. The new test asks two smoother questions:
+
+- **Place:** how far down the list is the talk, on average?
+- **Talk known:** how many of 100 words that people say do you know? This is the average of 24 sizes, from 300 to 10,000 words.
+
+Seven scores were compared. "Place" tells two lists apart two to five times more clearly than the old score.
+
+**The third version against the others**
+
+| Compared with | Place, judge 1 | Place, judge 2 | Talk known, judge 1 | Talk known, judge 2 | Better in |
+|---|---:|---:|---:|---:|---|
+| 日常 | 2.6% further in front | 7.0% | +0.45 | +0.78 | 10 of 10 groups of chats |
+| Jiten's free YouTube list | 7.6% | 5.0% | +0.50 | +0.17 | 10 of 10 |
+| The second version | 0.8% | 0.6% | +0.05 | +0.04 | 10 of 10 |
+| The first version, with automatic subtitles | 2.5% further back | 2.4% further back | −0.12 | −0.08 | 0 of 10 |
+
+"Better in" counts the place. So **it's no longer a tie with Jiten's free YouTube list.** With talk about errands, the third version is 3% further in front, and the talk known is the same (+0.03).
+
+**How good can a list get?** The words of one recording were used as a list for the other.
+
+| List | Talk known, judge 1 | Talk known, judge 2 |
+|---|---:|---:|
+| **This list** | **84.0** | **83.7** |
+| The other judge's real conversations | 84.4 | 84.7 |
+
+So real conversations from another place know only 0.4 to 1.0 words of 100 more. Chats from the same collection as the judge know up to 3 more. But those people live in the same area and talk about the same things.
+
+**Do more titles help?**
+
+| Change | Place, judge 1 | Place, judge 2 |
+|---|---:|---:|
+| 59 TV shows instead of 47 | 0.0% | 0.0% |
+| 13 YouTube channels instead of 11 | 0.5% better | 0.6% better |
+
+More TV shows don't help anymore. More YouTube channels do. So ボクらの時代 and 沸騰ワード10 stay out for now.
+
+**Script or quantity?** 69 love dramas from 2015 to 2020 were put into a list of their own, to compare them with the 59 shows. A few dating shows without a script are among them, which helps the dramas.
+
+| List alone, against the third version | Judge 1 | Judge 2 |
+|---|---:|---:|
+| **59 shows without a script** | **0.8% further back** | **2.6%** |
+| 1,579 dramas | 6.5% | 3.6% |
+| 69 dramas | 14.2% | 11.1% |
+
+- **Title for title, talk without a script is much better.** 59 shows beat even 1,579 dramas.
+- **But the dramas still help in the mix.** Without them, and with TV counted twice, the list is 2.4% and 4.1% worse. With only 69 dramas, it's 1.3% and 1.4% worse. So they bring talk that the shows don't have.
+
+**The recipe, searched again.** With the sharper score, each judge chose votes, limits, and corrections for 12 kinds of word. A formula with 11 dials was tried too. Each was learned from one judge and graded by the other. Without pushing long phrases forward, the talk known rises by 0.08 at most, and other scores fall. Long phrases further forward give a bit more, but they take up cards (part 20).
+
+**What this means.** This is the best mix of these sources. Only more YouTube channels with subtitles by people can still help, and not by much.
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
